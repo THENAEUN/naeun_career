@@ -16,7 +16,7 @@ source_locations: [{"source_id": "portfolio-001", "pages": [1, 2]}, {"source_id"
 - 팀 규모: 확인 필요
 - 진행 상태: 공개 코드와 GIF 데모 파일 존재. 개인 작업의 완료·운영 여부는 확인 필요.
 - 코드 저장소: [Dead-Chicken-Detection](https://github.com/THENAEUN/Dead-Chicken-Detection)
-- 확인 기술: Python, Ultralytics YOLO, OpenCV, NumPy, pandas, Pillow. README에는 YOLOv8로 기재되어 있으나 모델 가중치와 학습 코드는 공개되지 않아 실제 가중치의 세부 구조는 확인 필요.
+- 확인 기술: Python, Ultralytics YOLO, OpenCV, NumPy, pandas, Pillow. README에는 YOLOv8
 
 ## 배경과 목표
 양계장 영상에서 닭을 탐지·추적하고 움직임이 적은 개체를 표시하여 관리자가 폐사 의심 개체를 확인하도록 돕는 프로젝트다. README는 저화질·작은 객체, 휴식과 폐사의 유사성, 다른 닭에 의한 가림을 문제로 제시한다. Dead는 내부 상태명이며 실제 폐사를 확정하지 않는다.
@@ -27,7 +27,6 @@ source_locations: [{"source_id": "portfolio-001", "pages": [1, 2]}, {"source_id"
 ## 전체 결과물과 개인 기여
 - 프로젝트 결과물: 탐지·추적 스크립트, 움직임 분석 스크립트, 영상 시각화·저장과 CSV 기록 로직, GIF 데모 2개.
 - 본인이 직접 수행한 코드·데이터·학습·실험 범위: 확인 필요.
-- 팀원 수행 범위와 공동 의사결정: 확인 필요.
 
 ## 입력과 출력
 - 입력: 영상 video.mp4와 학습된 모델 best.pt. 실제 파일은 공개 저장소에 포함되지 않음.
