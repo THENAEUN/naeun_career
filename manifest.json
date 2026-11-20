@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "repository": "THENAEUN/naeun_career",
-  "build_id": "cce5df2c488108143fd811d870dca2028dcc7b24da9929ff9b0e86607b65634b",
+  "build_id": "d37a225abaf005fced9119893c0bb56480ba2687ec5241a89c2bdab75072b677",
   "build_id_kind": "sha256_of_generation_inputs_not_git_commit",
   "path_base": "repository_root",
   "path_separator": "/",
@@ -94,7 +94,8 @@
       "html_anchor": "guide-agents",
       "html_path": "docs/index.html#guide-agents",
       "sha256": "9125695ec84f2b1217d2fe6c92d432820c347b89269d41ca8e813a2c48eb70a0",
-      "missing_sections": []
+      "missing_sections": [],
+      "media": []
     },
     {
       "record_id": "guide:readme",
@@ -108,7 +109,8 @@
       "html_anchor": "guide-readme",
       "html_path": "docs/index.html#guide-readme",
       "sha256": "08de35289e5d3fbabee01ce85c082c770c605fbbdef8d2cf7db37220403657b6",
-      "missing_sections": []
+      "missing_sections": [],
+      "media": []
     },
     {
       "record_id": "guide:memory",
@@ -122,7 +124,8 @@
       "html_anchor": "guide-memory",
       "html_path": "docs/index.html#guide-memory",
       "sha256": "763e8bf274d813cc40f28dc3ffd4f4c224a611346f6db967151b4457ba1fa101",
-      "missing_sections": []
+      "missing_sections": [],
+      "media": []
     },
     {
       "record_id": "guide:file-map",
@@ -150,7 +153,8 @@
       "html_anchor": "guide-checklist",
       "html_path": "docs/index.html#guide-checklist",
       "sha256": "560f026dec79dc8eba6d6a03353fea6dc4200d66ea36a49c95cda49bf0239a5f",
-      "missing_sections": []
+      "missing_sections": [],
+      "media": []
     },
     {
       "record_id": "guide:start",
@@ -164,7 +168,8 @@
       "html_anchor": "guide-start",
       "html_path": "docs/index.html#guide-start",
       "sha256": "8438396979b9639f80b581673ff394af7e14995f3f8d266dde60133e843a83d4",
-      "missing_sections": []
+      "missing_sections": [],
+      "media": []
     },
     {
       "record_id": "guide:editing",
@@ -178,7 +183,8 @@
       "html_anchor": "guide-editing",
       "html_path": "docs/index.html#guide-editing",
       "sha256": "7ae04c0d7ad1fa5ad4e53eff96ff79dced16efdf45f11ff0a5f66c575c47d426",
-      "missing_sections": []
+      "missing_sections": [],
+      "media": []
     },
     {
       "record_id": "guide:project-template",
@@ -192,7 +198,8 @@
       "html_anchor": "guide-project-template",
       "html_path": "docs/index.html#guide-project-template",
       "sha256": "5f6398f85efa7e3bbd40fe18315ba6f31805404741a0dd7ede7f84e1ba2f2a63",
-      "missing_sections": []
+      "missing_sections": [],
+      "media": []
     },
     {
       "record_id": "guide:sources",
@@ -206,7 +213,8 @@
       "html_anchor": "guide-sources",
       "html_path": "docs/index.html#guide-sources",
       "sha256": "f3e4f9731ebc5357cda675c9ded40b9d5bf5aa6c68047bad5c699b4ed8c0b910",
-      "missing_sections": []
+      "missing_sections": [],
+      "media": []
     },
     {
       "record_id": "guide:outputs",
@@ -220,7 +228,8 @@
       "html_anchor": "guide-outputs",
       "html_path": "docs/index.html#guide-outputs",
       "sha256": "d30f76c76d7b4e7aecc091296c1dafc114a3ff870b7debfe7fbf54fe83767cf0",
-      "missing_sections": []
+      "missing_sections": [],
+      "media": []
     },
     {
       "record_id": "evidence:github-chicken-001",
@@ -234,7 +243,8 @@
       "html_anchor": "evidence-github-chicken-001",
       "html_path": "docs/index.html#evidence-github-chicken-001",
       "sha256": "6c3998244a17d3da7a0c12bf132de6a9e0875ac981202c164d49aaad78d2de83",
-      "missing_sections": []
+      "missing_sections": [],
+      "media": []
     },
     {
       "record_id": "evidence:github-go2-001",
@@ -248,7 +258,8 @@
       "html_anchor": "evidence-github-go2-001",
       "html_path": "docs/index.html#evidence-github-go2-001",
       "sha256": "0267cde0532c9ed1c55eb91fde314a5cff11f50377880fd976aceabe14de8f4e",
-      "missing_sections": []
+      "missing_sections": [],
+      "media": []
     },
     {
       "record_id": "evidence:github-dehaze-001",
@@ -262,7 +273,8 @@
       "html_anchor": "evidence-github-dehaze-001",
       "html_path": "docs/index.html#evidence-github-dehaze-001",
       "sha256": "b212042c40620f4e64f65c6156eb3ee5f925e7dd05ec666706f589393c8b809c",
-      "missing_sections": []
+      "missing_sections": [],
+      "media": []
     },
     {
       "record_id": "achievements:main",
@@ -326,7 +338,8 @@
           "section_title": "확인 사항",
           "text": "상장·선정 안내문 등 증빙 링크: 전체 확인 필요."
         }
-      ]
+      ],
+      "media": []
     },
     {
       "record_id": "activity:global-programs",
@@ -344,7 +357,8 @@
       "html_anchor": "activity-global-programs",
       "html_path": "docs/index.html#activity-global-programs",
       "sha256": "731ccef214cabb7f4d4f1caf4e5a4d284411d034a7f973c69b3908be88f16045",
-      "missing_sections": []
+      "missing_sections": [],
+      "media": []
     },
     {
       "record_id": "activity:training",
@@ -372,7 +386,8 @@
           "section_title": "교육·특강",
           "text": "2026 부트캠프 경험은 프로젝트 문서에 기재함. 과정의 정확한 명칭·운영기관·교육기간·수료 여부는 확인 필요."
         }
-      ]
+      ],
+      "media": []
     },
     {
       "record_id": "experience:research-assistant",
@@ -395,7 +410,8 @@
           "section_title": "전주대학교 빅데이터센터 학부 연구생",
           "text": "기간: 2024.12 ~ 현재(원문 표기; 현재 재직 여부 확인 필요)"
         }
-      ]
+      ],
+      "media": []
     },
     {
       "record_id": "profile:main",
@@ -430,7 +446,8 @@
           "section_title": "기록 원칙",
           "text": "학력 기간은 원문 표기를 유지함. 고등학교 졸업 월과 대학 재학 상태는 확인 필요."
         }
-      ]
+      ],
+      "media": []
     },
     {
       "record_id": "project:bee-mite-detection",
@@ -585,7 +602,8 @@
           "section_title": "개발 과정의 AI 활용 기록",
           "text": "근거 자료: 확인 필요 (공개 가능한 대화 요약, 커밋·PR, 실행 기록, 테스트 결과 등)"
         }
-      ]
+      ],
+      "media": []
     },
     {
       "record_id": "project:chicken-detection-tracking",
@@ -709,7 +727,8 @@
           "section_title": "개발 과정의 AI 활용 기록",
           "text": "근거 자료: 확인 필요 (공개 가능한 대화 요약, 커밋·PR, 실행 기록, 테스트 결과 등)"
         }
-      ]
+      ],
+      "media": []
     },
     {
       "record_id": "project:go2-cave-survivor",
@@ -819,7 +838,8 @@
           "section_title": "개발 과정의 AI 활용 기록",
           "text": "근거 자료: 확인 필요 (공개 가능한 대화 요약, 커밋·PR, 실행 기록, 테스트 결과 등)"
         }
-      ]
+      ],
+      "media": []
     },
     {
       "record_id": "project:hospital-delivery-robot",
@@ -982,7 +1002,8 @@
           "section_title": "개발 과정의 AI 활용 기록",
           "text": "근거 자료: 확인 필요 (공개 가능한 대화 요약, 커밋·PR, 실행 기록, 테스트 결과 등)"
         }
-      ]
+      ],
+      "media": []
     },
     {
       "record_id": "project:multimodal-braille",
@@ -1141,7 +1162,8 @@
           "section_title": "개발 과정의 AI 활용 기록",
           "text": "근거 자료: 확인 필요 (공개 가능한 대화 요약, 커밋·PR, 실행 기록, 테스트 결과 등)"
         }
-      ]
+      ],
+      "media": []
     },
     {
       "record_id": "project:senior-app-assistant",
@@ -1296,7 +1318,8 @@
           "section_title": "개발 과정의 AI 활용 기록",
           "text": "근거 자료: 확인 필요 (공개 가능한 대화 요약, 커밋·PR, 실행 기록, 테스트 결과 등)"
         }
-      ]
+      ],
+      "media": []
     },
     {
       "record_id": "project:tourism-trend-agent",
@@ -1451,7 +1474,8 @@
           "section_title": "개발 과정의 AI 활용 기록",
           "text": "근거 자료: 확인 필요 (공개 가능한 대화 요약, 커밋·PR, 실행 기록, 테스트 결과 등)"
         }
-      ]
+      ],
+      "media": []
     },
     {
       "record_id": "project:vit-dehazing",
@@ -1557,7 +1581,8 @@
           "section_title": "개발 과정의 AI 활용 기록",
           "text": "근거 자료: 확인 필요 (공개 가능한 대화 요약, 커밋·PR, 실행 기록, 테스트 결과 등)"
         }
-      ]
+      ],
+      "media": []
     },
     {
       "record_id": "research:skincare-recommendation",
@@ -1596,7 +1621,8 @@
           "section_title": "그래프 기반 스킨케어 추천 시스템",
           "text": "결과 및 논문 링크: 확인 필요"
         }
-      ]
+      ],
+      "media": []
     },
     {
       "record_id": "skills:main",
@@ -1649,7 +1675,8 @@
           "section_title": "원문 프로젝트에서 확인되는 기술 명칭",
           "text": "멀티모달 AI: 점자 번역 파이프라인 제목에 기재. 구체적 모델 확인 필요."
         }
-      ]
+      ],
+      "media": []
     }
   ],
   "generation_inputs": {
@@ -1674,7 +1701,7 @@
     "projects/tourism-trend-agent.md": "29852f89ac9ae67f8121a3d4b1c4861524b8df719845ed2a18b5d6197af5929d",
     "projects/vit-dehazing.md": "0c79d8a68281fe7b797909631d1e42ab17b5bdb1b56a8c21a69fc9c91ca467f9",
     "research/skincare-recommendation.md": "065a53b0b16329c819981de0e24f8ebba761e660fdda43a7ca89cafebb0097ab",
-    "scripts/archive_builder.py": "8f8168fb16e58d953a2d04bd736224a1b2daa2983a88f976dc0d3684eba49d8a",
+    "scripts/archive_builder.py": "71a0f4f834e025aff742d6f801913d488729063074c06163265b902607198c11",
     "scripts/build_html.py": "4029869b9c3747fde71d27d2bd6e50cfd1621d8a2e8cdbc413b585bb6724de20",
     "skills.md": "25e351eddceae2a69284d8e96a8851641f0d583b373cb47392a821a733ad169a",
     "sources/README.md": "f3e4f9731ebc5357cda675c9ded40b9d5bf5aa6c68047bad5c699b4ed8c0b910",
