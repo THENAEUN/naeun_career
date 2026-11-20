@@ -2,6 +2,7 @@
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 import argparse
+import base64
 import hashlib
 import html
 import json
@@ -133,7 +134,8 @@ def manifest_for(entries, hashes):
                      'html_anchor': anchor(item['record_id']),
                      'html_path': 'docs/index.html#'+anchor(item['record_id']),
                      'sha256': hashes[item['canonical_path']],
-                     'missing_sections': missing_sections(item['body']) if item['is_fact_record'] else []})
+                     'missing_sections': missing_sections(item['body']) if item['is_fact_record'] else [],
+                     'media': media_descriptors(item['body'],item['canonical_path'])})
     rows.insert(3, {'record_id':'guide:file-map','record_type':'generated_index','canonical_path':'FILE_MAP.md',
                     'title':'파일 지도','verification_status':'not_applicable','source_ids':[],'source_pages':[],
                     'is_fact_record':False,'html_anchor':'guide-file-map',
@@ -200,11 +202,47 @@ def basic_inline(text):
     text = re.sub(r'`([^`]+)`',r'<code>\1</code>',text)
     return re.sub(r'\*\*([^*]+)\*\*',r'<strong>\1</strong>',text)
 
+IMAGE_TYPES = {'.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg',
+               '.webp':'image/webp','.gif':'image/gif'}
+
+def image_info(alt, target, source):
+    path, fragment = resolve(source,target)
+    if fragment == 'external':
+        if urlsplit(path).scheme not in {'http','https'}:
+            raise ValueError('Image URL must use HTTP or HTTPS: '+target)
+        return {'kind':'image','alt':alt,'external_url':path,'embedded_in_html':False}
+    mime = IMAGE_TYPES.get(Path(path).suffix.lower())
+    if not mime:
+        raise ValueError('Use PNG, JPEG, WebP or GIF for images: '+target)
+    data = (ROOT/path).read_bytes()
+    return {'kind':'image','alt':alt,'canonical_path':path,'mime_type':mime,
+            'sha256':digest(data),'size_bytes':len(data),'embedded_in_html':True}
+
+def media_descriptors(body, source):
+    body = re.sub(r'```.*?```','',body,flags=re.S)
+    return [image_info(alt,target,source)
+            for alt,target in re.findall(r'!\[([^\]]*)\]\(([^\s)]+)\)',body)]
+
+def image_markup(alt, target, source):
+    info = image_info(alt,target,source)
+    if info['embedded_in_html']:
+        data = base64.b64encode((ROOT/info['canonical_path']).read_bytes()).decode('ascii')
+        src = 'data:'+info['mime_type']+';base64,'+data
+        location = 'data-source-path="'+html.escape(info['canonical_path'],quote=True)+'"'
+    else:
+        src = info['external_url']
+        location = 'data-source-url="'+html.escape(src,quote=True)+'"'
+    return '<img src="'+html.escape(src,quote=True)+'" alt="'+html.escape(alt,quote=True)+'" '+location+' loading="lazy" decoding="async">'
+
 def inline(text, source, anchors):
     result, last = [], 0
-    for match in re.finditer(r'\[([^\]]+)\]\(([^\s)]+)\)',text):
+    for match in re.finditer(r'(!?)\[([^\]]*)\]\(([^\s)]+)\)',text):
         result.append(basic_inline(text[last:match.start()]))
-        label, target = match.groups()
+        image, label, target = match.groups()
+        if image:
+            result.append(image_markup(label,target,source))
+            last = match.end()
+            continue
         path, fragment = resolve(source,target)
         if fragment == 'external': href = path
         elif path == 'docs/index.html': href = '#'+(fragment or 'agent-start')
@@ -225,6 +263,9 @@ def render(body, source, anchors):
                 code.append(lines[i]); i += 1
             if i >= len(lines): raise ValueError('Unclosed code fence: '+source)
             result.append('<pre><code>'+html.escape('\n'.join(code))+'</code></pre>')
+        elif re.fullmatch(r'!\[([^\]]*)\]\(([^\s)]+)\)',line.strip()):
+            alt,target = re.fullmatch(r'!\[([^\]]*)\]\(([^\s)]+)\)',line.strip()).groups()
+            result.append('<figure>'+image_markup(alt,target,source)+'<figcaption>'+basic_inline(alt or target)+'</figcaption></figure>')
         elif line.startswith('|'):
             rows = []
             while i < len(lines) and lines[i].startswith('|'):
@@ -256,6 +297,8 @@ def render(body, source, anchors):
     return '\n'.join(result)
 
 CSS = '''*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f5f1;color:#1c2c3c;font-family:system-ui,'Noto Sans KR',sans-serif;line-height:1.75}main{max-width:1160px;margin:auto;padding:28px}h1{font-size:36px;line-height:1.3}h2{font-size:25px;line-height:1.4;margin-top:0}h3{font-size:19px;margin-top:26px}h4{font-size:16px}a{color:#096b70;text-underline-offset:4px}p,li,dd{overflow-wrap:anywhere}code{font-size:.92em;background:#edf2f3;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{background:#142b38;color:#eff7f5;padding:18px;overflow-x:auto;border-radius:8px}pre code{background:transparent;color:inherit;padding:0;white-space:pre}.hero,article,nav{background:#fff;border:1px solid #d7e0e1;border-radius:12px;padding:28px;margin-bottom:24px}.hero{border-top:5px solid #157d7c}.eyebrow,.kind{color:#4a696c;text-transform:uppercase;letter-spacing:.08em;font-size:12px}.snapshot{font-size:12px;word-break:break-all;color:#53656b}nav ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 32px;padding-left:22px}nav small{display:block;font-size:11px;color:#63717a;overflow-wrap:anywhere}article{scroll-margin-top:20px}article>header{border-bottom:1px solid #dce5e5;padding-bottom:14px;margin-bottom:20px}dl{display:grid;grid-template-columns:180px minmax(0,1fr);font-size:13px;gap:5px;margin-bottom:0}dt{font-weight:600}dd{margin:0}.provenance{font-size:13px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:12px;text-align:left;vertical-align:top;border-bottom:1px solid #dce5e5;min-width:100px;overflow-wrap:anywhere}th{background:#edf4f3}li{margin-bottom:8px}@media(max-width:650px){main{padding:14px}.hero,article,nav{padding:18px}h1{font-size:28px}h2{font-size:23px}dl{grid-template-columns:1fr;gap:3px}dd{margin-bottom:6px}nav ol{grid-template-columns:1fr}}@media print{body{background:white}main{max-width:none}nav{display:none}article{break-before:page;border:0;padding:0}.table-wrap{overflow:visible}th,td{min-width:0}}'''
+
+CSS += 'img{max-width:100%;height:auto}figure{margin:24px 0}figure img{display:block;border:1px solid #dce5e5;border-radius:8px}figcaption{margin-top:8px;font-size:13px;color:#53656b;overflow-wrap:anywhere}'
 
 def html_document(manifest, documents):
     anchors = {row['canonical_path']:row['html_anchor'] for row in manifest['records']}
