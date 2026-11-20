@@ -1,0 +1,43 @@
+name: Update career archive
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: career-archive-main
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read the current main branch
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Generate HTML and indexes
+        run: python3 scripts/build_html.py
+
+      - name: Check generated files
+        run: python3 scripts/build_html.py --check
+
+      - name: Save generated files
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- docs/index.html FILE_MAP.md manifest.json
+          if git diff --cached --quiet -- docs/index.html FILE_MAP.md manifest.json; then
+            echo "Generated files are already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update generated career archive"
+          git push origin HEAD:main
