@@ -1,3 +1,11 @@
+---
+record_id: "activity:training"
+record_type: "activity"
+verification_status: "source_based_draft"
+source_ids: ["portfolio-001"]
+source_pages: [1, 2]
+---
+
 # 교육·특강
 
 | 교육명 | 기간 | 수료·증빙 상태 | 추가 확인 |
@@ -9,3 +17,8 @@
 - 2026 부트캠프 경험은 프로젝트 문서에 기재함. 과정의 정확한 명칭·운영기관·교육기간·수료 여부는 확인 필요.
 - 수료증이 없는 특강은 실제 참여 자료와 실습 결과가 있으면 추가할 수 있으나, 수료를 단정하지 않음.
 - 출처: 첨부 포트폴리오 1~2쪽.
+
+## 원본 파일 위치
+- 출처 ID: portfolio-001
+- [출처 PDF](../sources/portfolio_bootcamp.pdf)
+- [전체 경험 목록](../README.md)

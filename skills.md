@@ -1,3 +1,11 @@
+---
+record_id: "skills:main"
+record_type: "skills"
+verification_status: "source_based_draft"
+source_ids: ["portfolio-001"]
+source_pages: [1, 2, 3]
+---
+
 # 학습 이력과 역량 근거
 
 이 문서의 과목 목록은 원문에 적힌 수업·학습 이력이다. 수강 사실만으로 실무 숙련도를 확정하지 않는다.
@@ -18,3 +26,8 @@
 - 멀티모달 AI: 점자 번역 파이프라인 제목에 기재. 구체적 모델 확인 필요.
 
 출처: 첨부 포트폴리오 1~3쪽.
+
+## 원본 파일 위치
+- 출처 ID: portfolio-001
+- [출처 PDF](sources/portfolio_bootcamp.pdf)
+- [전체 경험 목록](README.md)

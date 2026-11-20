@@ -1,3 +1,11 @@
+---
+record_id: "achievements:main"
+record_type: "achievements"
+verification_status: "source_based_draft"
+source_ids: ["portfolio-001"]
+source_pages: [1, 2]
+---
+
 # 수상·선정 이력
 
 | 대회·선정명 | 일자 | 주관·관련 기관(원문 표기) | 수상·선정 내용 |
@@ -23,3 +31,8 @@
 - 우수참여자 선정은 별도의 수상 등급으로 바꾸지 않음.
 - 자격증은 원문에 기재되지 않음. 보유하지 않았다고 단정하지 않음.
 - 출처: 첨부 포트폴리오 1~2쪽.
+
+## 원본 파일 위치
+- 출처 ID: portfolio-001
+- [출처 PDF](sources/portfolio_bootcamp.pdf)
+- [전체 경험 목록](README.md)

@@ -1,3 +1,11 @@
+---
+record_id: "activity:global-programs"
+record_type: "activity"
+verification_status: "source_based_draft"
+source_ids: ["portfolio-001"]
+source_pages: [3]
+---
+
 # 해외연수·교류
 
 | 프로그램 | 지역 | 기간 |
@@ -14,3 +22,8 @@
 - 결과물 또는 이후 학업·프로젝트에 적용한 사례
 - 기간만으로 외국어 숙련도나 글로벌 협업 역량을 단정하지 않음.
 - 출처: 첨부 포트폴리오 3쪽.
+
+## 원본 파일 위치
+- 출처 ID: portfolio-001
+- [출처 PDF](../sources/portfolio_bootcamp.pdf)
+- [전체 경험 목록](../README.md)

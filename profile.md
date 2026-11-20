@@ -1,3 +1,11 @@
+---
+record_id: "profile:main"
+record_type: "profile"
+verification_status: "source_based_draft"
+source_ids: ["portfolio-001"]
+source_pages: [1]
+---
+
 # 기본 정보
 
 ## 원문에 기재된 정보
@@ -15,3 +23,8 @@
 - 학력 기간은 원문 표기를 유지함. 고등학교 졸업 월과 대학 재학 상태는 확인 필요.
 - 생년월일은 자기소개서·포트폴리오 공통 원본에 필수적이지 않아 이 초안에는 옮기지 않음.
 - 출처: 첨부 포트폴리오 1쪽, 현재 대화의 GitHub 화면.
+
+## 원본 파일 위치
+- 출처 ID: portfolio-001
+- [출처 PDF](sources/portfolio_bootcamp.pdf)
+- [전체 경험 목록](README.md)
