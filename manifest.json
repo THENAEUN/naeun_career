@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "repository": "THENAEUN/naeun_career",
-  "build_id": "ac4783d13f0c97d48d33936341392317a7cc254218150d8d889c511789b5d5b1",
+  "build_id": "904c5b59167524aedf77f138d67c6d3c2c0db9f2898ebe04f19a03c0194769c9",
   "build_id_kind": "sha256_of_generation_inputs_not_git_commit",
   "path_base": "repository_root",
   "path_separator": "/",
@@ -619,7 +619,7 @@
       "is_fact_record": true,
       "html_anchor": "project-chicken-detection-tracking",
       "html_path": "docs/index.html#project-chicken-detection-tracking",
-      "sha256": "32efb320507fd060115caab6b70265c8e179e75b7827ef50c806f8b19547ca3d",
+      "sha256": "8390c09a95965df82bb0fd102df89f4f3438bea90e320bdfcdfed90730e5f45e",
       "missing_sections": [
         {
           "section_title": "기본 정보",
@@ -630,16 +630,8 @@
           "text": "진행 상태: 공개 코드와 GIF 데모 파일 존재. 개인 작업의 완료·운영 여부는 확인 필요."
         },
         {
-          "section_title": "기본 정보",
-          "text": "확인 기술: Python, Ultralytics YOLO, OpenCV, NumPy, pandas, Pillow. README에는 YOLOv8로 기재되어 있으나 모델 가중치와 학습 코드는 공개되지 않아 실제 가중치의 세부 구조는 확인 필요."
-        },
-        {
           "section_title": "전체 결과물과 개인 기여",
           "text": "본인이 직접 수행한 코드·데이터·학습·실험 범위: 확인 필요."
-        },
-        {
-          "section_title": "전체 결과물과 개인 기여",
-          "text": "팀원 수행 범위와 공동 의사결정: 확인 필요."
         },
         {
           "section_title": "공개 코드에서 확인한 구현",
@@ -1678,7 +1670,7 @@
     "outputs/README.md": "d30f76c76d7b4e7aecc091296c1dafc114a3ff870b7debfe7fbf54fe83767cf0",
     "profile.md": "e5f0535b650613f7ba10d7c1dc25b2816de22e1ced1f6a17287be7051e5c5feb",
     "projects/bee-mite-detection.md": "cc2d73778c3434fc3a76f18869de1326d86f4ab90f7127ebc2e1dd41ef5cfd3e",
-    "projects/chicken-detection-tracking.md": "32efb320507fd060115caab6b70265c8e179e75b7827ef50c806f8b19547ca3d",
+    "projects/chicken-detection-tracking.md": "8390c09a95965df82bb0fd102df89f4f3438bea90e320bdfcdfed90730e5f45e",
     "projects/go2-cave-survivor.md": "5cb1d53beee971debd5785f33a6cc91d483353b66c3ed577bf59652239995a51",
     "projects/hospital-delivery-robot.md": "40318b04c04fd8185ecadff74f69677b5a7c006a7886bf70d803f1ce4517f7cf",
     "projects/multimodal-braille.md": "1ff2e0d0a79675d34e5139dc123f1863b39200df696b1209f65bf4927038b140",
