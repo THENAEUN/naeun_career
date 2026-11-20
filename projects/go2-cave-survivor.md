@@ -26,8 +26,8 @@ Gazebo 동굴 환경에서 Go2의 RGB-D 영상으로 사람을 탐지하고, 사
 - 결과물: 조난자 탐지·깊이 계산·좌표 변환·정지 노드, RGB-D 카메라 Xacro와 로봇 설정 수정본, 동굴 World 수정본, 의존성·설치 절차.
 - 기존 오픈소스 활용: unitree-go2-ros2의 로봇 모델·CHAMP 제어·Gazebo 통합, gazebo_cave_world의 동굴 환경.
 - 저장소의 THIRD_PARTY.md는 카메라 추가, launch 수정, 보행 파라미터 조정, 조난자 모델 재배치를 프로젝트 수정 사항으로 구분함.
-- 해당 수정 중 본인이 직접 맡은 범위, 팀원 역할, 개인 의사결정: 확인 필요. 기존 로봇 제어·동굴 환경 전체를 직접 개발했다고 쓰지 않음.
-
+- 역할 : 조난자 탐지
+  
 ## 입력과 출력
 - 입력: RGB, Depth, Depth CameraInfo, Gazebo /odom/ground_truth.
 - 출력: world frame의 /survivor_position(PointStamped), 정지용 /cmd_vel(Twist), 탐지·깊이·좌표 로그와 시각화.
