@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "repository": "THENAEUN/naeun_career",
-  "build_id": "44d0e33766aa45c6b8de5da175bfa6a26c01aeef669b4a9b2e86baa9cbbe717f",
+  "build_id": "803c88c98fe035acf37f1349f406cff0bb9cf5bac79cf7031f8436c37e63b1f9",
   "build_id_kind": "sha256_of_generation_inputs_not_git_commit",
   "path_base": "repository_root",
   "path_separator": "/",
@@ -33,12 +33,52 @@
   "sources": [
     {
       "source_id": "portfolio-001",
+      "kind": "user_document",
       "title": "포트폴리오 부트캠프",
       "canonical_path": "sources/portfolio_bootcamp.pdf",
       "page_count": 3,
       "evidence_status": "user_provided_original_not_independently_verified",
       "sha256": "f7ce204b507b7406bb04bd014f09e9b8e8d32ac3de58afb2fa077eb7f512965a",
       "size_bytes": 339942
+    },
+    {
+      "source_id": "github-chicken-001",
+      "kind": "github_repository_review",
+      "title": "닭 폐사체 프로젝트 저장소 확인",
+      "canonical_path": "sources/github-chicken-001.md",
+      "repository": "THENAEUN/Dead-Chicken-Detection",
+      "repository_url": "https://github.com/THENAEUN/Dead-Chicken-Detection",
+      "commit": "e625ed7210d48490c5e0ef55d667c04565e03263",
+      "reviewed_at": "2026-11-20",
+      "evidence_status": "static_review_not_runtime_reproduction",
+      "sha256": "6c3998244a17d3da7a0c12bf132de6a9e0875ac981202c164d49aaad78d2de83",
+      "size_bytes": 2142
+    },
+    {
+      "source_id": "github-go2-001",
+      "kind": "github_repository_review",
+      "title": "Go2 조난자 탐지 프로젝트 저장소 확인",
+      "canonical_path": "sources/github-go2-001.md",
+      "repository": "THENAEUN/go2-cave-survivor-detection",
+      "repository_url": "https://github.com/THENAEUN/go2-cave-survivor-detection",
+      "commit": "b9cfa1346c06c61274dd58e850c8ab5672506f8c",
+      "reviewed_at": "2026-11-20",
+      "evidence_status": "static_review_not_runtime_reproduction",
+      "sha256": "0267cde0532c9ed1c55eb91fde314a5cff11f50377880fd976aceabe14de8f4e",
+      "size_bytes": 3471
+    },
+    {
+      "source_id": "github-dehaze-001",
+      "kind": "github_repository_review",
+      "title": "DEHAZE 프로젝트 저장소 확인",
+      "canonical_path": "sources/github-dehaze-001.md",
+      "repository": "THENAEUN/DEHAZE",
+      "repository_url": "https://github.com/THENAEUN/DEHAZE",
+      "commit": "e77eb3aeba7a2e445759241c82159554147da37c",
+      "reviewed_at": "2026-11-20",
+      "evidence_status": "static_review_not_runtime_reproduction",
+      "sha256": "b212042c40620f4e64f65c6156eb3ee5f925e7dd05ec666706f589393c8b809c",
+      "size_bytes": 1427
     }
   ],
   "records": [
@@ -53,7 +93,7 @@
       "is_fact_record": false,
       "html_anchor": "guide-agents",
       "html_path": "docs/index.html#guide-agents",
-      "sha256": "a85d490527651f3a84cf96294e0dcc8d92b3c02a24a6b0c8d8d4d6c6154e6ac4",
+      "sha256": "9125695ec84f2b1217d2fe6c92d432820c347b89269d41ca8e813a2c48eb70a0",
       "missing_sections": []
     },
     {
@@ -67,7 +107,7 @@
       "is_fact_record": false,
       "html_anchor": "guide-readme",
       "html_path": "docs/index.html#guide-readme",
-      "sha256": "7376c42deeff52decd0a4b73df141c8e567f763f52f9debcf9c92c4b369a97d8",
+      "sha256": "08de35289e5d3fbabee01ce85c082c770c605fbbdef8d2cf7db37220403657b6",
       "missing_sections": []
     },
     {
@@ -81,7 +121,7 @@
       "is_fact_record": false,
       "html_anchor": "guide-memory",
       "html_path": "docs/index.html#guide-memory",
-      "sha256": "2afc2031e0f2ce44768b550107ee60fe314509e89ad203083792d51b67037fcc",
+      "sha256": "763e8bf274d813cc40f28dc3ffd4f4c224a611346f6db967151b4457ba1fa101",
       "missing_sections": []
     },
     {
@@ -109,7 +149,7 @@
       "is_fact_record": false,
       "html_anchor": "guide-checklist",
       "html_path": "docs/index.html#guide-checklist",
-      "sha256": "cb4183ef38bcb3a4a8792e7de7cf79dc9e85b1074158060250b241e560cc8f97",
+      "sha256": "560f026dec79dc8eba6d6a03353fea6dc4200d66ea36a49c95cda49bf0239a5f",
       "missing_sections": []
     },
     {
@@ -165,7 +205,7 @@
       "is_fact_record": false,
       "html_anchor": "guide-sources",
       "html_path": "docs/index.html#guide-sources",
-      "sha256": "a92002b231bf5be185489162f6592d3286593c5c2b41889b3b2c93f14edd06c3",
+      "sha256": "f3e4f9731ebc5357cda675c9ded40b9d5bf5aa6c68047bad5c699b4ed8c0b910",
       "missing_sections": []
     },
     {
@@ -180,6 +220,48 @@
       "html_anchor": "guide-outputs",
       "html_path": "docs/index.html#guide-outputs",
       "sha256": "d30f76c76d7b4e7aecc091296c1dafc114a3ff870b7debfe7fbf54fe83767cf0",
+      "missing_sections": []
+    },
+    {
+      "record_id": "evidence:github-chicken-001",
+      "record_type": "evidence_review_not_experience",
+      "canonical_path": "sources/github-chicken-001.md",
+      "title": "닭 폐사체 프로젝트 저장소 확인",
+      "verification_status": "not_applicable",
+      "source_ids": [],
+      "source_pages": [],
+      "is_fact_record": false,
+      "html_anchor": "evidence-github-chicken-001",
+      "html_path": "docs/index.html#evidence-github-chicken-001",
+      "sha256": "6c3998244a17d3da7a0c12bf132de6a9e0875ac981202c164d49aaad78d2de83",
+      "missing_sections": []
+    },
+    {
+      "record_id": "evidence:github-go2-001",
+      "record_type": "evidence_review_not_experience",
+      "canonical_path": "sources/github-go2-001.md",
+      "title": "Go2 조난자 탐지 프로젝트 저장소 확인",
+      "verification_status": "not_applicable",
+      "source_ids": [],
+      "source_pages": [],
+      "is_fact_record": false,
+      "html_anchor": "evidence-github-go2-001",
+      "html_path": "docs/index.html#evidence-github-go2-001",
+      "sha256": "0267cde0532c9ed1c55eb91fde314a5cff11f50377880fd976aceabe14de8f4e",
+      "missing_sections": []
+    },
+    {
+      "record_id": "evidence:github-dehaze-001",
+      "record_type": "evidence_review_not_experience",
+      "canonical_path": "sources/github-dehaze-001.md",
+      "title": "DEHAZE 프로젝트 저장소 확인",
+      "verification_status": "not_applicable",
+      "source_ids": [],
+      "source_pages": [],
+      "is_fact_record": false,
+      "html_anchor": "evidence-github-dehaze-001",
+      "html_path": "docs/index.html#evidence-github-dehaze-001",
+      "sha256": "b212042c40620f4e64f65c6156eb3ee5f925e7dd05ec666706f589393c8b809c",
       "missing_sections": []
     },
     {
@@ -524,20 +606,36 @@
     {
       "record_id": "project:chicken-detection-tracking",
       "record_type": "project",
-      "verification_status": "source_based_draft",
+      "verification_status": "source_and_repository_reviewed_draft",
       "source_ids": [
-        "portfolio-001"
+        "portfolio-001",
+        "github-chicken-001"
       ],
       "source_pages": [
         1,
         2
+      ],
+      "source_locations": [
+        {
+          "source_id": "portfolio-001",
+          "pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "source_id": "github-chicken-001",
+          "repository": "THENAEUN/Dead-Chicken-Detection",
+          "commit": "e625ed7210d48490c5e0ef55d667c04565e03263",
+          "review_path": "sources/github-chicken-001.md"
+        }
       ],
       "canonical_path": "projects/chicken-detection-tracking.md",
       "title": "닭 폐사체 탐지 및 추적 시스템",
       "is_fact_record": true,
       "html_anchor": "project-chicken-detection-tracking",
       "html_path": "docs/index.html#project-chicken-detection-tracking",
-      "sha256": "7338d42e39318089273c04d65c678527d7e757f02dc83160462f2ecaf0c05420",
+      "sha256": "32efb320507fd060115caab6b70265c8e179e75b7827ef50c806f8b19547ca3d",
       "missing_sections": [
         {
           "section_title": "기본 정보",
@@ -545,79 +643,43 @@
         },
         {
           "section_title": "기본 정보",
-          "text": "진행 상태: 확인 필요"
+          "text": "진행 상태: 공개 코드와 GIF 데모 파일 존재. 개인 작업의 완료·운영 여부는 확인 필요."
         },
         {
           "section_title": "기본 정보",
-          "text": "코드 저장소: 확인 필요"
+          "text": "확인 기술: Python, Ultralytics YOLO, OpenCV, NumPy, pandas, Pillow. README에는 YOLOv8로 기재되어 있으나 모델 가중치와 학습 코드는 공개되지 않아 실제 가중치의 세부 구조는 확인 필요."
         },
         {
-          "section_title": "기본 정보",
-          "text": "원문에 명시된 기술·방법: YOLO(버전 확인 필요)"
+          "section_title": "전체 결과물과 개인 기여",
+          "text": "본인이 직접 수행한 코드·데이터·학습·실험 범위: 확인 필요."
         },
         {
-          "section_title": "개인 기여와 팀 결과 구분",
-          "text": "위 작업 중 직접 수행한 범위: 확인 필요"
+          "section_title": "전체 결과물과 개인 기여",
+          "text": "팀원 수행 범위와 공동 의사결정: 확인 필요."
         },
         {
-          "section_title": "개인 기여와 팀 결과 구분",
-          "text": "팀원이 수행한 범위: 확인 필요"
+          "section_title": "공개 코드에서 확인한 구현",
+          "text": "| movement_analysis.py | YOLO predict 후 직전 프레임 박스 중 최대 IoU를 고르고 0.45 초과이면 ID 연결 | 두 스크립트의 추적 방식이 다름. 밀집 상황의 동일 개체 연결 성능은 미측정 |"
         },
         {
-          "section_title": "개인 기여와 팀 결과 구분",
-          "text": "공동으로 결정한 사항: 확인 필요"
+          "section_title": "문제 해결 과정과 선택 이유",
+          "text": "방법 선택의 의도: README에 서술된 맥락은 확인되지만 본인이 비교한 대안·개인 결정 과정은 확인 필요."
         },
         {
-          "section_title": "배경과 목표",
-          "text": "해결하려던 문제와 대상 사용자: 확인 필요"
+          "section_title": "성과와 검증 상태",
+          "text": "Precision, Recall, 오탐률, 재연결 성공률, 처리 FPS, 기존 방식 대비 개선 수치는 공개되지 않아 확인 필요."
         },
         {
-          "section_title": "배경과 목표",
-          "text": "성공 기준: 확인 필요"
+          "section_title": "성과와 검증 상태",
+          "text": "학습 데이터 구성·모델 학습 범위·실험 환경·재현 결과: 확인 필요."
         },
         {
-          "section_title": "문제 해결 사례",
-          "text": "실제 어려움: 확인 필요"
+          "section_title": "한계와 향후 과제",
+          "text": "공개 코드의 메모리는 직전 탐지 목록을 사용하며 장시간 가림 이후 복구는 추가 확인 필요."
         },
         {
-          "section_title": "문제 해결 사례",
-          "text": "검토한 방법: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "선택한 방법과 이유: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "본인이 실행한 작업: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "결과와 확인 방법: 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "정량 성과: 미기재. 측정 여부 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "측정 조건·비교 기준: 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "구현 결과물·발표 자료: 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "관련 코드·커밋·PR: 확인 필요"
-        },
-        {
-          "section_title": "한계와 배운 점",
-          "text": "확인 필요"
-        },
-        {
-          "section_title": "출처와 확인 사항",
-          "text": "본 문서는 원문 기반 초안이며, 개인 기여·현재 상태·성과를 추가 확인해야 함."
+          "section_title": "한계와 향후 과제",
+          "text": "개인이 배운 점과 이후 실제 개선 결과: 확인 필요."
         },
         {
           "section_title": "개발 과정의 AI 활용 기록",
@@ -676,111 +738,62 @@
     {
       "record_id": "project:go2-cave-survivor",
       "record_type": "project",
-      "verification_status": "source_based_draft",
+      "verification_status": "source_and_repository_reviewed_draft",
       "source_ids": [
-        "portfolio-001"
+        "portfolio-001",
+        "github-go2-001"
       ],
       "source_pages": [
         1
+      ],
+      "source_locations": [
+        {
+          "source_id": "portfolio-001",
+          "pages": [
+            1
+          ]
+        },
+        {
+          "source_id": "github-go2-001",
+          "repository": "THENAEUN/go2-cave-survivor-detection",
+          "commit": "b9cfa1346c06c61274dd58e850c8ab5672506f8c",
+          "review_path": "sources/github-go2-001.md"
+        }
       ],
       "canonical_path": "projects/go2-cave-survivor.md",
       "title": "Go2 Cave Survivor Detection",
       "is_fact_record": true,
       "html_anchor": "project-go2-cave-survivor",
       "html_path": "docs/index.html#project-go2-cave-survivor",
-      "sha256": "d8efb9b05c4267c8f707314ac3f4f9bd8004752d6ebf46912e06113040852c02",
+      "sha256": "5cb1d53beee971debd5785f33a6cc91d483353b66c3ed577bf59652239995a51",
       "missing_sections": [
         {
           "section_title": "기본 정보",
-          "text": "기간: 2026년(세부 기간 확인 필요)"
+          "text": "기간: 2026년 (세부 기간 확인 필요)"
         },
         {
           "section_title": "기본 정보",
-          "text": "소속·진행 맥락: 2026 부트캠프 ND1, ND3 중 세부 과정 확인 필요"
+          "text": "소속·진행 맥락: 원본 포트폴리오의 2026 부트캠프 ND1·ND3 항목. 정확한 과정 연결과 팀 규모는 확인 필요."
         },
         {
           "section_title": "기본 정보",
-          "text": "팀 규모: 확인 필요"
+          "text": "진행 상태: 시뮬레이션 탐지·좌표 변환·정지 로직과 실행 절차가 공개되어 있음. 실물 로봇 검증·개인 담당 범위는 확인 필요."
         },
         {
           "section_title": "기본 정보",
-          "text": "진행 상태: 확인 필요"
+          "text": "모델 선택: 코드의 기본 후보는 yolo11n.pt이며 YOLO_MODEL 환경 변수나 yolov8n.pt 등 다른 후보도 지원. 실제 사용 가중치·추가 학습 여부는 확인 필요."
         },
         {
-          "section_title": "기본 정보",
-          "text": "코드 저장소: 확인 필요"
+          "section_title": "전체 결과물과 개인 기여",
+          "text": "해당 수정 중 본인이 직접 맡은 범위, 팀원 역할, 개인 의사결정: 확인 필요. 기존 로봇 제어·동굴 환경 전체를 직접 개발했다고 쓰지 않음."
         },
         {
-          "section_title": "기본 정보",
-          "text": "원문에 명시된 기술·방법: 확인 필요"
+          "section_title": "문제 해결 과정과 선택 이유",
+          "text": "위 선택에서 본인이 직접 수행한 판단·수정·비교 실험 범위: 확인 필요."
         },
         {
-          "section_title": "원문에 기재된 작업",
-          "text": "확인 필요"
-        },
-        {
-          "section_title": "개인 기여와 팀 결과 구분",
-          "text": "위 작업 중 직접 수행한 범위: 확인 필요"
-        },
-        {
-          "section_title": "개인 기여와 팀 결과 구분",
-          "text": "팀원이 수행한 범위: 확인 필요"
-        },
-        {
-          "section_title": "개인 기여와 팀 결과 구분",
-          "text": "공동으로 결정한 사항: 확인 필요"
-        },
-        {
-          "section_title": "배경과 목표",
-          "text": "해결하려던 문제와 대상 사용자: 확인 필요"
-        },
-        {
-          "section_title": "배경과 목표",
-          "text": "성공 기준: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "실제 어려움: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "검토한 방법: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "선택한 방법과 이유: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "본인이 실행한 작업: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "결과와 확인 방법: 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "정량 성과: 미기재. 측정 여부 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "측정 조건·비교 기준: 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "구현 결과물·발표 자료: 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "관련 코드·커밋·PR: 확인 필요"
-        },
-        {
-          "section_title": "한계와 배운 점",
-          "text": "확인 필요"
-        },
-        {
-          "section_title": "출처와 확인 사항",
-          "text": "본 문서는 원문 기반 초안이며, 개인 기여·현재 상태·성과를 추가 확인해야 함."
+          "section_title": "현재 한계와 향후 과제",
+          "text": "본인이 배운 점과 실제 후속 개선 결과: 확인 필요."
         },
         {
           "section_title": "개발 과정의 AI 활용 기록",
@@ -1471,95 +1484,54 @@
     {
       "record_id": "project:vit-dehazing",
       "record_type": "project",
-      "verification_status": "source_based_draft",
+      "verification_status": "source_and_repository_reviewed_draft",
       "source_ids": [
-        "portfolio-001"
+        "portfolio-001",
+        "github-dehaze-001"
       ],
       "source_pages": [
         1
+      ],
+      "source_locations": [
+        {
+          "source_id": "portfolio-001",
+          "pages": [
+            1
+          ]
+        },
+        {
+          "source_id": "github-dehaze-001",
+          "repository": "THENAEUN/DEHAZE",
+          "commit": "e77eb3aeba7a2e445759241c82159554147da37c",
+          "review_path": "sources/github-dehaze-001.md"
+        }
       ],
       "canonical_path": "projects/vit-dehazing.md",
       "title": "Vision Transformer 기반 이미지 안개 제거",
       "is_fact_record": true,
       "html_anchor": "project-vit-dehazing",
       "html_path": "docs/index.html#project-vit-dehazing",
-      "sha256": "10b45682bb1c32db563f10ab9bc17275a6c112d096b19f11dd7ffe8288dfc82a",
+      "sha256": "0c79d8a68281fe7b797909631d1e42ab17b5bdb1b56a8c21a69fc9c91ca467f9",
       "missing_sections": [
         {
           "section_title": "기본 정보",
-          "text": "팀 규모: 확인 필요"
+          "text": "팀 규모와 본인 담당 범위: 확인 필요"
         },
         {
-          "section_title": "기본 정보",
-          "text": "진행 상태: 확인 필요"
+          "section_title": "전체 결과물과 개인 기여",
+          "text": "본인이 직접 구현·설계한 범위, 기존 모델·팀원 작업과의 구분: 확인 필요."
         },
         {
-          "section_title": "기본 정보",
-          "text": "코드 저장소: 확인 필요"
+          "section_title": "입력과 출력",
+          "text": "현재 커밋에는 위 이미지·CSV·평가 스크립트가 없어 실제 생성 결과는 확인 필요."
         },
         {
-          "section_title": "개인 기여와 팀 결과 구분",
-          "text": "위 작업 중 직접 수행한 범위: 확인 필요"
+          "section_title": "적용 범위와 향후 과제",
+          "text": "각 단계의 완료 여부와 영상 실시간 처리 성능은 확인 필요. 향후 목표를 구현 완료 성과로 바꾸지 않음."
         },
         {
-          "section_title": "개인 기여와 팀 결과 구분",
-          "text": "팀원이 수행한 범위: 확인 필요"
-        },
-        {
-          "section_title": "개인 기여와 팀 결과 구분",
-          "text": "공동으로 결정한 사항: 확인 필요"
-        },
-        {
-          "section_title": "배경과 목표",
-          "text": "해결하려던 문제와 대상 사용자: 확인 필요"
-        },
-        {
-          "section_title": "배경과 목표",
-          "text": "성공 기준: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "실제 어려움: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "검토한 방법: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "선택한 방법과 이유: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "본인이 실행한 작업: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "결과와 확인 방법: 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "정량 성과: 미기재. 측정 여부 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "측정 조건·비교 기준: 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "구현 결과물·발표 자료: 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "관련 코드·커밋·PR: 확인 필요"
-        },
-        {
-          "section_title": "한계와 배운 점",
-          "text": "확인 필요"
-        },
-        {
-          "section_title": "출처와 확인 사항",
-          "text": "본 문서는 원문 기반 초안이며, 개인 기여·현재 상태·성과를 추가 확인해야 함."
+          "section_title": "적용 범위와 향후 과제",
+          "text": "주관적 배운 점, 손실 함수 비교 실험, 패치 적용 전후 검증 자료: 확인 필요."
         },
         {
           "section_title": "개발 과정의 AI 활용 기록",
@@ -1671,7 +1643,7 @@
       "is_fact_record": true,
       "html_anchor": "skills-main",
       "html_path": "docs/index.html#skills-main",
-      "sha256": "67d2c926ba9b2aaf97c78fbb2f2deec3391bcfee32c6d71ce02bb0542346a391",
+      "sha256": "25e351eddceae2a69284d8e96a8851641f0d583b373cb47392a821a733ad169a",
       "missing_sections": [
         {
           "section_title": "학습 이력과 역량 근거",
@@ -1695,7 +1667,7 @@
         },
         {
           "section_title": "원문 프로젝트에서 확인되는 기술 명칭",
-          "text": "YOLO: 닭 폐사체 탐지 및 추적 프로젝트에 기재. 버전 확인 필요."
+          "text": "YOLO: 닭 폐사체 저장소 README에 YOLOv8로 기재. Ultralytics 호출은 코드 확인, 실제 가중치의 구조·학습 범위는 추가 확인 필요."
         },
         {
           "section_title": "원문 프로젝트에서 확인되는 기술 명칭",
@@ -1709,32 +1681,36 @@
     }
   ],
   "generation_inputs": {
-    "AGENTS.md": "a85d490527651f3a84cf96294e0dcc8d92b3c02a24a6b0c8d8d4d6c6154e6ac4",
-    "CHECKLIST.md": "cb4183ef38bcb3a4a8792e7de7cf79dc9e85b1074158060250b241e560cc8f97",
+    "AGENTS.md": "9125695ec84f2b1217d2fe6c92d432820c347b89269d41ca8e813a2c48eb70a0",
+    "CHECKLIST.md": "560f026dec79dc8eba6d6a03353fea6dc4200d66ea36a49c95cda49bf0239a5f",
     "EDITING.md": "7ae04c0d7ad1fa5ad4e53eff96ff79dced16efdf45f11ff0a5f66c575c47d426",
-    "README.md": "7376c42deeff52decd0a4b73df141c8e567f763f52f9debcf9c92c4b369a97d8",
+    "README.md": "08de35289e5d3fbabee01ce85c082c770c605fbbdef8d2cf7db37220403657b6",
     "START_HERE.md": "8438396979b9639f80b581673ff394af7e14995f3f8d266dde60133e843a83d4",
     "achievements.md": "7fff6ab50a98e2f87818e4bf517cb497f293ef3908fd3c86b56d829bdbf763ab",
     "activities/global-programs.md": "731ccef214cabb7f4d4f1caf4e5a4d284411d034a7f973c69b3908be88f16045",
     "activities/training.md": "7c2b3b229b650eb6d32b86e57b2f3934aa8dec47ae0172c6d37f464902109ea2",
     "experience/research-assistant.md": "54b85b7b65ff6a913f7993c00228f1f1c56d613d841453cbe8f57507f06a57b2",
-    "memory.md": "2afc2031e0f2ce44768b550107ee60fe314509e89ad203083792d51b67037fcc",
+    "memory.md": "763e8bf274d813cc40f28dc3ffd4f4c224a611346f6db967151b4457ba1fa101",
     "outputs/README.md": "d30f76c76d7b4e7aecc091296c1dafc114a3ff870b7debfe7fbf54fe83767cf0",
     "profile.md": "e5f0535b650613f7ba10d7c1dc25b2816de22e1ced1f6a17287be7051e5c5feb",
     "projects/bee-mite-detection.md": "cc2d73778c3434fc3a76f18869de1326d86f4ab90f7127ebc2e1dd41ef5cfd3e",
-    "projects/chicken-detection-tracking.md": "7338d42e39318089273c04d65c678527d7e757f02dc83160462f2ecaf0c05420",
-    "projects/go2-cave-survivor.md": "d8efb9b05c4267c8f707314ac3f4f9bd8004752d6ebf46912e06113040852c02",
+    "projects/chicken-detection-tracking.md": "32efb320507fd060115caab6b70265c8e179e75b7827ef50c806f8b19547ca3d",
+    "projects/go2-cave-survivor.md": "5cb1d53beee971debd5785f33a6cc91d483353b66c3ed577bf59652239995a51",
     "projects/hospital-delivery-robot.md": "40318b04c04fd8185ecadff74f69677b5a7c006a7886bf70d803f1ce4517f7cf",
     "projects/multimodal-braille.md": "1ff2e0d0a79675d34e5139dc123f1863b39200df696b1209f65bf4927038b140",
     "projects/senior-app-assistant.md": "0ed2127f4e999d642c597f06bf8bad7aaf33e25f7565196fd608744d63a518a2",
     "projects/tourism-trend-agent.md": "29852f89ac9ae67f8121a3d4b1c4861524b8df719845ed2a18b5d6197af5929d",
-    "projects/vit-dehazing.md": "10b45682bb1c32db563f10ab9bc17275a6c112d096b19f11dd7ffe8288dfc82a",
+    "projects/vit-dehazing.md": "0c79d8a68281fe7b797909631d1e42ab17b5bdb1b56a8c21a69fc9c91ca467f9",
     "research/skincare-recommendation.md": "065a53b0b16329c819981de0e24f8ebba761e660fdda43a7ca89cafebb0097ab",
-    "scripts/archive_builder.py": "c610fe0a5c074fc5ee743687be62f11b3778da3b3495ef9369fddfd96054c592",
+    "scripts/archive_builder.py": "8f8168fb16e58d953a2d04bd736224a1b2daa2983a88f976dc0d3684eba49d8a",
     "scripts/build_html.py": "4029869b9c3747fde71d27d2bd6e50cfd1621d8a2e8cdbc413b585bb6724de20",
-    "skills.md": "67d2c926ba9b2aaf97c78fbb2f2deec3391bcfee32c6d71ce02bb0542346a391",
-    "sources/README.md": "a92002b231bf5be185489162f6592d3286593c5c2b41889b3b2c93f14edd06c3",
+    "skills.md": "25e351eddceae2a69284d8e96a8851641f0d583b373cb47392a821a733ad169a",
+    "sources/README.md": "f3e4f9731ebc5357cda675c9ded40b9d5bf5aa6c68047bad5c699b4ed8c0b910",
+    "sources/github-chicken-001.md": "6c3998244a17d3da7a0c12bf132de6a9e0875ac981202c164d49aaad78d2de83",
+    "sources/github-dehaze-001.md": "b212042c40620f4e64f65c6156eb3ee5f925e7dd05ec666706f589393c8b809c",
+    "sources/github-go2-001.md": "0267cde0532c9ed1c55eb91fde314a5cff11f50377880fd976aceabe14de8f4e",
     "sources/portfolio_bootcamp.pdf": "f7ce204b507b7406bb04bd014f09e9b8e8d32ac3de58afb2fa077eb7f512965a",
+    "sources/registry.json": "932a5e5b90682a7700521dfb893b167384ccb6a29da3a571c7ca0c614f6d87c5",
     "templates/project.md": "5f6398f85efa7e3bbd40fe18315ba6f31805404741a0dd7ede7f84e1ba2f2a63"
   },
   "generated_files": [

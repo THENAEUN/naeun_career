@@ -22,6 +22,9 @@
 | guide:project-template | template_not_experience | [templates/project.md](templates/project.md) | [HTML](docs/index.html#guide-project-template) |
 | guide:sources | source_index | [sources/README.md](sources/README.md) | [HTML](docs/index.html#guide-sources) |
 | guide:outputs | output_guidance | [outputs/README.md](outputs/README.md) | [HTML](docs/index.html#guide-outputs) |
+| evidence:github-chicken-001 | evidence_review_not_experience | [sources/github-chicken-001.md](sources/github-chicken-001.md) | [HTML](docs/index.html#evidence-github-chicken-001) |
+| evidence:github-go2-001 | evidence_review_not_experience | [sources/github-go2-001.md](sources/github-go2-001.md) | [HTML](docs/index.html#evidence-github-go2-001) |
+| evidence:github-dehaze-001 | evidence_review_not_experience | [sources/github-dehaze-001.md](sources/github-dehaze-001.md) | [HTML](docs/index.html#evidence-github-dehaze-001) |
 | achievements:main | achievements | [achievements.md](achievements.md) | [HTML](docs/index.html#achievements-main) |
 | activity:global-programs | activity | [activities/global-programs.md](activities/global-programs.md) | [HTML](docs/index.html#activity-global-programs) |
 | activity:training | activity | [activities/training.md](activities/training.md) | [HTML](docs/index.html#activity-training) |
@@ -39,9 +42,12 @@
 | skills:main | skills | [skills.md](skills.md) | [HTML](docs/index.html#skills-main) |
 
 ## 근거 자료
-| 출처 ID | 경로 | 쪽수 |
+| 출처 ID | 경로 | 근거 범위 |
 |---|---|---|
-| portfolio-001 | [sources/portfolio_bootcamp.pdf](sources/portfolio_bootcamp.pdf) | 3 |
+| portfolio-001 | [sources/portfolio_bootcamp.pdf](sources/portfolio_bootcamp.pdf) | 3쪽 PDF |
+| github-chicken-001 | [sources/github-chicken-001.md](sources/github-chicken-001.md) | GitHub 고정 커밋 정적 확인 |
+| github-go2-001 | [sources/github-go2-001.md](sources/github-go2-001.md) | GitHub 고정 커밋 정적 확인 |
+| github-dehaze-001 | [sources/github-dehaze-001.md](sources/github-dehaze-001.md) | GitHub 고정 커밋 정적 확인 |
 
 ## 생성·작성 결과 구분
 - `docs/index.html`: 안내와 경험 원본 본문을 합친 읽기 스냅샷
@@ -51,6 +57,6 @@
 
 ## 동기화 식별자
 생성 입력 묶음 ID(깃 커밋 번호가 아님):
-44d0e33766aa45c6b8de5da175bfa6a26c01aeef669b4a9b2e86baa9cbbe717f
+803c88c98fe035acf37f1349f406cff0bb9cf5bac79cf7031f8436c37e63b1f9
 
 원본 변경 후 `python3 scripts/build_html.py`를 실행하고 생성 파일을 함께 반영합니다.

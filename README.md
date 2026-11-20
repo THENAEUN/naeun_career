@@ -2,7 +2,7 @@
 
 자기소개서·이력서·포트폴리오 작성에 활용할 경험과 근거 자료를 정리합니다.
 
-첨부 포트폴리오를 바탕으로 만든 초안입니다. ‘확인 필요’ 항목은 아직 검증되지 않았으며, 개인 역할·성과·현재 상태를 추정해서 작성하지 않습니다.
+첨부 포트폴리오와 사용자 지정 GitHub 저장소의 문서·코드를 바탕으로 만든 초안입니다. ‘확인 필요’ 항목은 아직 검증되지 않았으며, 개인 역할·성과·현재 상태를 추정해서 작성하지 않습니다.
 
 ## 에이전트가 처음 읽을 위치
 1. [AGENTS.md](AGENTS.md): 읽는 순서와 경로·작성 규칙
@@ -27,7 +27,7 @@ HTML만 전달할 때는 [docs/index.html](docs/index.html)을 사용합니다. 
 | [실시간 꿀벌 응애 탐지 시스템](projects/bee-mite-detection.md) | 2026.03 ~ 현재(원문 표기; 종료 여부 확인 필요) | 실시간 소형 객체 탐지 모델 개발 및 데이터 수집·학습 파이프라인 전 과정 |
 | [트렌드 조사 및 아이디어 구체화 활용 도우미 에이전트](projects/tourism-trend-agent.md) | 2026년(세부 기간 확인 필요) | 트렌드 분석 및 사용자 시각 웹페이지 제작 |
 | [병원 배달 로봇](projects/hospital-delivery-robot.md) | 2026년(세부 기간 확인 필요) | 확인 필요 |
-| [Go2 Cave Survivor Detection](projects/go2-cave-survivor.md) | 2026년(세부 기간 확인 필요) | 확인 필요 |
+| [Go2 Cave Survivor Detection](projects/go2-cave-survivor.md) | 2026년(세부 기간 확인 필요) | 사람 탐지·깊이 계산·좌표 변환·정지 구현 확인, 개인 기여 확인 필요 |
 | [고령자 어플 도우미 서비스 에이전트](projects/senior-app-assistant.md) | 2026년(세부 기간 확인 필요) | 사용자의 편의성을 고려한 화면 구성 |
 | [Vision Transformer 기반 이미지 안개 제거](projects/vit-dehazing.md) | 2026년 1학기 | Vision Transformer 기반 이미지 안개 제거 모델 및 커스텀 손실 함수 설계 |
 | [문맥 인지형 멀티모달 AI 기반 점자 번역 파이프라인](projects/multimodal-braille.md) | 2025.12 ~ 2026.06 | 개인 담당 범위 확인 필요. 원문에는 파이프라인 개발로 기재됨. |
@@ -41,6 +41,12 @@ HTML만 전달할 때는 [docs/index.html](docs/index.html)을 사용합니다. 
 - [수상·선정 이력](achievements.md)
 - [교육·특강](activities/training.md)
 - [해외연수·교류](activities/global-programs.md)
+
+## GitHub 근거로 보완한 프로젝트
+- 닭 폐사체: 영역 선택·IoU 연결·정지 프레임·CSV 구현을 확인함. 시간 기반 재연결 설명과 코드의 차이를 상세 문서에 구분함.
+- Go2: RGB-D 깊이 계산·좌표 변환·정지 기능과 오픈소스 활용 범위를 확인함. 자율 탐색·Nav2는 향후 과제로 구분함.
+- DEHAZE: README의 방법·평가 설명을 반영함. 소스·결과 파일이 없어 코드 검증 완료로 표현하지 않음.
+- 위 확인은 개인 기여·성능 재현·AI 개발 도구 사용 확인을 대체하지 않음.
 
 ## 평소 수정과 자동 갱신
 - [수정 위치·자동화 설치·AI 활용 기록 안내](EDITING.md)

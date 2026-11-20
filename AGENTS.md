@@ -21,12 +21,13 @@ HTML 하나만 전달받으면 `docs/index.html` 상단의 같은 읽기 순서�
 - `manifest.json`에 있는 파일·HTML 앵커를 사용합니다. 존재하지 않는 경로나 과거 채팅 속 로컬 경로를 추정하지 않습니다.
 
 ## 무엇을 사실 근거로 사용할지
-- 경험 사실은 해당 경험의 원본 Markdown에서 읽습니다. 원본 PDF는 `sources/portfolio_bootcamp.pdf`이며 각 기록의 `source_pages`를 확인합니다.
+- 경험 사실은 해당 경험의 원본 Markdown에서 읽습니다. PDF는 `sources/portfolio_bootcamp.pdf`이며 `source_pages`는 portfolio-001의 PDF 쪽수입니다. GitHub 추가 근거는 sources/registry.json, source_locations와 근거 메모의 고정 커밋 링크를 확인합니다.
 - `memory.md`는 맥락 메모입니다. 추가 성과나 독립적인 증빙이 아닙니다.
 - README는 요약이고, FILE_MAP과 manifest는 위치 정보입니다. 이를 새로운 경험 사실로 취급하지 않습니다.
 - HTML은 동일 원본에서 생성한 읽기용 스냅샷입니다. Markdown과 다른 경우 HTML을 다시 만들기 전까지 원본 Markdown을 기준으로 합니다.
 - 원본 Markdown과 증빙이 모순되면 임의로 한쪽을 확정하지 말고 충돌을 표시합니다. 명시적인 사용자 정정이 있다면 근거와 함께 반영합니다.
-- 자료의 `source_based_draft`는 사용자 제공 문서 기반 초안이라는 의미입니다. 외부 검증 완료나 프로젝트 완료를 뜻하지 않습니다.
+- `source_based_draft`는 사용자 문서 기반, `source_and_repository_reviewed_draft`는 문서·저장소를 정적으로 대조한 초안입니다. 두 상태 모두 개인 기여 확인·런타임 재현·성능 검증 완료를 뜻하지 않습니다.
+- 저장소 README의 보고와 소스 코드 확인, 실제 실행·측정 결과를 구분합니다. 코드 없는 문서의 구현 설명을 코드 검증된 사실로 승격하지 않습니다.
 - 같은 작업에서는 가능한 한 같은 Git 커밋의 파일을 읽습니다. `build_id`는 생성 입력 묶음의 식별자이며 Git 커밋 SHA가 아닙니다. 원본의 SHA-256으로 생성본과 일치하는지 비교할 수 있습니다.
 - HTML만 받은 경우 그 스냅샷 안의 자료만 사용하고, 저장소 최신 내용까지 확인했다고 표현하지 않습니다.
 

@@ -20,7 +20,7 @@ source_pages: [1, 2, 3]
 | 자연어처리 | 직접 사용한 모델·전처리·평가 사례 | 코드·실험 확인 필요 |
 
 ## 원문 프로젝트에서 확인되는 기술 명칭
-- YOLO: 닭 폐사체 탐지 및 추적 프로젝트에 기재. 버전 확인 필요.
+- YOLO: 닭 폐사체 저장소 README에 YOLOv8로 기재. Ultralytics 호출은 코드 확인, 실제 가중치의 구조·학습 범위는 추가 확인 필요.
 - Vision Transformer: 안개 제거 프로젝트에 기재.
 - TurtleBot3, Nav2, LLM: 병원 배달 로봇 제목에 기재. 개인 활용 범위 확인 필요.
 - 멀티모달 AI: 점자 번역 파이프라인 제목에 기재. 구체적 모델 확인 필요.
@@ -31,3 +31,9 @@ source_pages: [1, 2, 3]
 - 출처 ID: portfolio-001
 - [출처 PDF](sources/portfolio_bootcamp.pdf)
 - [전체 경험 목록](README.md)
+
+## GitHub로 확인한 프로젝트 기술
+- [닭 폐사체](projects/chicken-detection-tracking.md): 선택 영역 처리, IoU ID 연결, 중심 이동량·상태 분류, 영상·CSV 기록.
+- [Go2](projects/go2-cave-survivor.md): ROS2, RGB-D, CameraInfo, TF, World 좌표 계산, 토픽 발행·정지 제어.
+- [DEHAZE](projects/vit-dehazing.md): Color Loss·패치 추론·평가 자동화는 README 설명이며 현재 공개 코드로 대조하지 못함.
+- 이 목록은 프로젝트에서 확인한 기술이며 개인 숙련도·직접 수행 범위를 확정하지 않음.

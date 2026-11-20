@@ -1,0 +1,43 @@
+[
+  {
+    "source_id": "portfolio-001",
+    "kind": "user_document",
+    "title": "포트폴리오 부트캠프",
+    "canonical_path": "sources/portfolio_bootcamp.pdf",
+    "page_count": 3,
+    "evidence_status": "user_provided_original_not_independently_verified"
+  },
+  {
+    "source_id": "github-chicken-001",
+    "kind": "github_repository_review",
+    "title": "닭 폐사체 프로젝트 저장소 확인",
+    "canonical_path": "sources/github-chicken-001.md",
+    "repository": "THENAEUN/Dead-Chicken-Detection",
+    "repository_url": "https://github.com/THENAEUN/Dead-Chicken-Detection",
+    "commit": "e625ed7210d48490c5e0ef55d667c04565e03263",
+    "reviewed_at": "2026-11-20",
+    "evidence_status": "static_review_not_runtime_reproduction"
+  },
+  {
+    "source_id": "github-go2-001",
+    "kind": "github_repository_review",
+    "title": "Go2 조난자 탐지 프로젝트 저장소 확인",
+    "canonical_path": "sources/github-go2-001.md",
+    "repository": "THENAEUN/go2-cave-survivor-detection",
+    "repository_url": "https://github.com/THENAEUN/go2-cave-survivor-detection",
+    "commit": "b9cfa1346c06c61274dd58e850c8ab5672506f8c",
+    "reviewed_at": "2026-11-20",
+    "evidence_status": "static_review_not_runtime_reproduction"
+  },
+  {
+    "source_id": "github-dehaze-001",
+    "kind": "github_repository_review",
+    "title": "DEHAZE 프로젝트 저장소 확인",
+    "canonical_path": "sources/github-dehaze-001.md",
+    "repository": "THENAEUN/DEHAZE",
+    "repository_url": "https://github.com/THENAEUN/DEHAZE",
+    "commit": "e77eb3aeba7a2e445759241c82159554147da37c",
+    "reviewed_at": "2026-11-20",
+    "evidence_status": "static_review_not_runtime_reproduction"
+  }
+]

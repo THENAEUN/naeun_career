@@ -22,9 +22,13 @@ CONTROL = [
     ('guide:sources', 'source_index', 'sources/README.md'),
     ('guide:outputs', 'output_guidance', 'outputs/README.md'),
 ]
-SOURCE = {'source_id': 'portfolio-001', 'title': '포트폴리오 부트캠프',
-          'canonical_path': 'sources/portfolio_bootcamp.pdf', 'page_count': 3,
-          'evidence_status': 'user_provided_original_not_independently_verified'}
+SOURCES = json.loads((ROOT/'sources/registry.json').read_text(encoding='utf-8'))
+SOURCE_BY_ID = {source['source_id']:source for source in SOURCES}
+if len(SOURCE_BY_ID) != len(SOURCES):
+    raise ValueError('Duplicate source_id in source registry')
+SOURCE = SOURCE_BY_ID['portfolio-001']
+CONTROL += [('evidence:'+source['source_id'], 'evidence_review_not_experience', source['canonical_path'])
+            for source in SOURCES if source.get('kind') == 'github_repository_review']
 
 def read(path):
     return (ROOT/path).read_text(encoding='utf-8')
@@ -79,8 +83,10 @@ def collect():
             raise ValueError('Invalid record metadata: '+path)
         if not isinstance(meta['source_ids'], list) or not isinstance(meta['source_pages'], list):
             raise ValueError('Source metadata must be arrays: '+path)
-        if set(meta['source_ids'])-{SOURCE['source_id']}:
+        if set(meta['source_ids'])-set(SOURCE_BY_ID):
             raise ValueError('Unregistered source: '+path)
+        if meta['source_pages'] and SOURCE['source_id'] not in meta['source_ids']:
+            raise ValueError('PDF pages require portfolio-001: '+path)
         if any(type(n) is not int or not 1 <= n <= SOURCE['page_count'] for n in meta['source_pages']):
             raise ValueError('Invalid source page: '+path)
         entries.append({**meta, 'canonical_path': path, 'title': title(body), 'body': body, 'is_fact_record': True})
@@ -140,8 +146,9 @@ def manifest_for(entries, hashes):
             'authority':{'facts':'canonical Markdown and referenced source evidence','memory':'context_only_not_evidence',
                          'html':'generated_snapshot','outputs':'generated_drafts_excluded_from_fact_retrieval'},
             'exclusions':['outputs/** (except outputs/README.md guidance)'],
-            'sources':[{**SOURCE,'sha256':hashes[SOURCE['canonical_path']],
-                        'size_bytes':(ROOT/SOURCE['canonical_path']).stat().st_size}],
+            'sources':[{**source,'sha256':hashes[source['canonical_path']],
+                        'size_bytes':(ROOT/source['canonical_path']).stat().st_size}
+                       for source in SOURCES],
             'records':rows,'generation_inputs':hashes,'generated_files':sorted(GENERATED)}
 
 def file_map(manifest):
@@ -153,10 +160,11 @@ def file_map(manifest):
     for row in manifest['records']:
         path = row['canonical_path']
         lines.append(f"| {row['record_id']} | {row['record_type']} | [{path}]({path}) | [HTML]({row['html_path']}) |")
-    lines += ['', '## 근거 자료', '| 출처 ID | 경로 | 쪽수 |', '|---|---|---|']
+    lines += ['', '## 근거 자료', '| 출처 ID | 경로 | 근거 범위 |', '|---|---|---|']
     for row in manifest['sources']:
         path = row['canonical_path']
-        lines.append(f"| {row['source_id']} | [{path}]({path}) | {row['page_count']} |")
+        scope = str(row['page_count'])+'쪽 PDF' if row.get('page_count') else 'GitHub 고정 커밋 정적 확인'
+        lines.append(f"| {row['source_id']} | [{path}]({path}) | {scope} |")
     lines += ['', '## 생성·작성 결과 구분',
               '- `docs/index.html`: 안내와 경험 원본 본문을 합친 읽기 스냅샷',
               '- `manifest.json`: 같은 입력의 ID·경로·출처·SHA-256 정보',
@@ -262,10 +270,20 @@ def html_document(manifest, documents):
                  'data-source-ids':json.dumps(row['source_ids'],ensure_ascii=False),
                  'data-source-pages':json.dumps(row['source_pages']),
                  'data-source-sha256':row['sha256'] or 'generated-index'}
+        if row.get('source_locations'):
+            attrs['data-source-locations'] = json.dumps(row['source_locations'],ensure_ascii=False)
         attrs_text = ' '.join(k+'="'+html.escape(v,quote=True)+'"' for k,v in attrs.items())
         details = '<dl><dt>고유 ID</dt><dd>'+html.escape(row['record_id'])+'</dd><dt>저장소 루트 기준 경로</dt><dd><a href="../'+quote(path,safe='/')+'">'+html.escape(path)+'</a></dd><dt>자료 상태</dt><dd>'+html.escape(row['verification_status'])+'</dd></dl>'
         if row['source_ids']:
-            details += '<p class="provenance">출처 ID: '+html.escape(', '.join(row['source_ids']))+' · PDF 쪽수: '+', '.join('<a href="../sources/portfolio_bootcamp.pdf#page='+str(n)+'">'+str(n)+'</a>' for n in row['source_pages'])+'</p>'
+            source_links = []
+            for source_id in row['source_ids']:
+                location = SOURCE_BY_ID[source_id]['canonical_path']
+                href = '#'+anchors[location] if location in anchors else '../'+quote(location,safe='/')
+                source_links.append('<a href="'+href+'">'+html.escape(source_id)+'</a>')
+            details += '<p class="provenance">출처: '+', '.join(source_links)
+            if row['source_pages']:
+                details += ' · portfolio-001 PDF 쪽수: '+', '.join('<a href="../sources/portfolio_bootcamp.pdf#page='+str(n)+'">'+str(n)+'</a>' for n in row['source_pages'])
+            details += '</p>'
         sections.append('<article '+attrs_text+'><header><p class="kind">'+html.escape(row['record_type'])+'</p><h2>'+html.escape(row['title'])+'</h2>'+details+'</header>'+render(documents[path],path,anchors)+'</article>')
     embedded = dump(manifest).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
     return ('<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
