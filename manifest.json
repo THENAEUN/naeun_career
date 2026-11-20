@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "repository": "THENAEUN/naeun_career",
-  "build_id": "904c5b59167524aedf77f138d67c6d3c2c0db9f2898ebe04f19a03c0194769c9",
+  "build_id": "cce5df2c488108143fd811d870dca2028dcc7b24da9929ff9b0e86607b65634b",
   "build_id_kind": "sha256_of_generation_inputs_not_git_commit",
   "path_base": "repository_root",
   "path_separator": "/",
@@ -741,7 +741,7 @@
       "is_fact_record": true,
       "html_anchor": "project-go2-cave-survivor",
       "html_path": "docs/index.html#project-go2-cave-survivor",
-      "sha256": "5cb1d53beee971debd5785f33a6cc91d483353b66c3ed577bf59652239995a51",
+      "sha256": "b406647154c687f7abf36bc21a816ee1c242bf0eb2d1ee25b23806f5812e1e2a",
       "missing_sections": [
         {
           "section_title": "기본 정보",
@@ -758,10 +758,6 @@
         {
           "section_title": "기본 정보",
           "text": "모델 선택: 코드의 기본 후보는 yolo11n.pt이며 YOLO_MODEL 환경 변수나 yolov8n.pt 등 다른 후보도 지원. 실제 사용 가중치·추가 학습 여부는 확인 필요."
-        },
-        {
-          "section_title": "전체 결과물과 개인 기여",
-          "text": "해당 수정 중 본인이 직접 맡은 범위, 팀원 역할, 개인 의사결정: 확인 필요. 기존 로봇 제어·동굴 환경 전체를 직접 개발했다고 쓰지 않음."
         },
         {
           "section_title": "문제 해결 과정과 선택 이유",
@@ -1671,7 +1667,7 @@
     "profile.md": "e5f0535b650613f7ba10d7c1dc25b2816de22e1ced1f6a17287be7051e5c5feb",
     "projects/bee-mite-detection.md": "cc2d73778c3434fc3a76f18869de1326d86f4ab90f7127ebc2e1dd41ef5cfd3e",
     "projects/chicken-detection-tracking.md": "8390c09a95965df82bb0fd102df89f4f3438bea90e320bdfcdfed90730e5f45e",
-    "projects/go2-cave-survivor.md": "5cb1d53beee971debd5785f33a6cc91d483353b66c3ed577bf59652239995a51",
+    "projects/go2-cave-survivor.md": "b406647154c687f7abf36bc21a816ee1c242bf0eb2d1ee25b23806f5812e1e2a",
     "projects/hospital-delivery-robot.md": "40318b04c04fd8185ecadff74f69677b5a7c006a7886bf70d803f1ce4517f7cf",
     "projects/multimodal-braille.md": "1ff2e0d0a79675d34e5139dc123f1863b39200df696b1209f65bf4927038b140",
     "projects/senior-app-assistant.md": "0ed2127f4e999d642c597f06bf8bad7aaf33e25f7565196fd608744d63a518a2",
