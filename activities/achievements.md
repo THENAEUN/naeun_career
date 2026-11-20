@@ -31,7 +31,7 @@ source_pages: [1, 2]
   학생들이 수강할 수업에 대한 인사이트를 도출.
 - 본인 역할: 직접 담당한 내용을 입력
 
-![2025 빅데이터 분석 경진대회 상장](sources/awards/bigdata-2025.jpeg)
+![2025 빅데이터 분석 경진대회 상장](../sources/awards/bigdata-2025.jpeg)
 
 ### 2024 빅데이터 분석 경진대회
 
@@ -40,7 +40,7 @@ source_pages: [1, 2]
 - 활동 내용: 실제 수행한 내용을 입력
 - 본인 역할: 직접 담당한 내용을 입력
 
-![2024 빅데이터 분석 경진대회 상장](sources/awards/bigdata-2024.jpeg)
+![2024 빅데이터 분석 경진대회 상장](../sources/awards/bigdata-2024.jpeg)
 
 ### AI융합 문제발굴 산학연계 해커톤
 
@@ -49,7 +49,7 @@ source_pages: [1, 2]
 - 활동 내용: 실제 수행한 내용을 입력
 - 본인 역할: 직접 담당한 내용을 입력
 
-![2024 빅데이터 분석 경진대회 상장](sources/awards/2024_coss.jpeg)
+![2024 빅데이터 분석 경진대회 상장](../sources/awards/2024_coss.jpeg)
 
 ## 교내대회·교내 선정 수상
 
