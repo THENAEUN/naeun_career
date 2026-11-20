@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "repository": "THENAEUN/naeun_career",
-  "build_id": "803c88c98fe035acf37f1349f406cff0bb9cf5bac79cf7031f8436c37e63b1f9",
+  "build_id": "ac4783d13f0c97d48d33936341392317a7cc254218150d8d889c511789b5d5b1",
   "build_id_kind": "sha256_of_generation_inputs_not_git_commit",
   "path_base": "repository_root",
   "path_separator": "/",
@@ -389,27 +389,11 @@
       "is_fact_record": true,
       "html_anchor": "experience-research-assistant",
       "html_path": "docs/index.html#experience-research-assistant",
-      "sha256": "54b85b7b65ff6a913f7993c00228f1f1c56d613d841453cbe8f57507f06a57b2",
+      "sha256": "beb96199634f792769303c96690031378b59800be120208570da12bf5cd3d129",
       "missing_sections": [
         {
           "section_title": "전주대학교 빅데이터센터 학부 연구생",
           "text": "기간: 2024.12 ~ 현재(원문 표기; 현재 재직 여부 확인 필요)"
-        },
-        {
-          "section_title": "전주대학교 빅데이터센터 학부 연구생",
-          "text": "수행 업무: 확인 필요"
-        },
-        {
-          "section_title": "전주대학교 빅데이터센터 학부 연구생",
-          "text": "참여 연구·프로젝트: 확인 필요"
-        },
-        {
-          "section_title": "전주대학교 빅데이터센터 학부 연구생",
-          "text": "개인 담당 범위: 확인 필요"
-        },
-        {
-          "section_title": "전주대학교 빅데이터센터 학부 연구생",
-          "text": "결과물과 근거: 확인 필요"
         }
       ]
     },
@@ -1689,7 +1673,7 @@
     "achievements.md": "7fff6ab50a98e2f87818e4bf517cb497f293ef3908fd3c86b56d829bdbf763ab",
     "activities/global-programs.md": "731ccef214cabb7f4d4f1caf4e5a4d284411d034a7f973c69b3908be88f16045",
     "activities/training.md": "7c2b3b229b650eb6d32b86e57b2f3934aa8dec47ae0172c6d37f464902109ea2",
-    "experience/research-assistant.md": "54b85b7b65ff6a913f7993c00228f1f1c56d613d841453cbe8f57507f06a57b2",
+    "experience/research-assistant.md": "beb96199634f792769303c96690031378b59800be120208570da12bf5cd3d129",
     "memory.md": "763e8bf274d813cc40f28dc3ffd4f4c224a611346f6db967151b4457ba1fa101",
     "outputs/README.md": "d30f76c76d7b4e7aecc091296c1dafc114a3ff870b7debfe7fbf54fe83767cf0",
     "profile.md": "e5f0535b650613f7ba10d7c1dc25b2816de22e1ced1f6a17287be7051e5c5feb",

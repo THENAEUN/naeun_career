@@ -57,6 +57,6 @@
 
 ## 동기화 식별자
 생성 입력 묶음 ID(깃 커밋 번호가 아님):
-803c88c98fe035acf37f1349f406cff0bb9cf5bac79cf7031f8436c37e63b1f9
+ac4783d13f0c97d48d33936341392317a7cc254218150d8d889c511789b5d5b1
 
 원본 변경 후 `python3 scripts/build_html.py`를 실행하고 생성 파일을 함께 반영합니다.
