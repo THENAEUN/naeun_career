@@ -14,12 +14,12 @@ source_pages: [1, 2]
 
 | 대회명 | 수상일 | 주관·관련 기관 | 수상 내용 |
 |---|---|---|---|
-| 2025 빅데이터 분석 경진대회 | 2025.11.22 | Big Data Center, Jeonju University | 수상 · 상명·등급 확인 필요 |
-| 2024 빅데이터 분석 경진대회 | 2024.11.02 | Big Data Center, Jeonju University | 수상 · 상명·등급 확인 필요 |
-| AI융합 문제발굴 산학연계 해커톤 | 2024.08.23 | AI Innovation Convergence University Project Group, Chonnam National University | 수상 · 상명·등급 확인 필요 |
-| 2023년 특성화 분야 MD 국내외 서비스러닝 경진대회 | 2024.01.24 | University Innovation Support Project, Jeonju University | 수상 · 상명·등급 확인 필요 |
-| AI 해커톤 - AI를 활용한 auto car 자율주행 | 2023.12.26 | AI Innovation Convergence University Project Group | 수상 · 상명·등급 확인 필요 |
-| 2023 COSS 서포터즈 워크숍 콘텐츠 제작 경진대회 | 2023.06.23 | National Research Foundation of Korea | 수상 · 상명·등급 확인 필요 |
+| 2025 빅데이터 분석 경진대회 | 2025.11.22 | Big Data Center, Jeonju University | 장려상 |
+| 2024 빅데이터 분석 경진대회 | 2024.11.02 | Big Data Center, Jeonju University | 총장상 |
+| AI융합 문제발굴 산학연계 해커톤 | 2024.08.23 | AI Innovation Convergence University Project Group, Chonnam National University | 은상 |
+| 2023년 특성화 분야 MD 국내외 서비스러닝 경진대회 | 2024.01.24 | University Innovation Support Project, Jeonju University | 최우수상 |
+| AI 해커톤 - AI를 활용한 auto car 자율주행 | 2023.12.26 | AI Innovation Convergence University Project Group | 최우수상 |
+| 2023 COSS 서포터즈 워크숍 콘텐츠 제작 경진대회 | 2023.06.23 | National Research Foundation of Korea | 대상 |
 
 ## 수상 증빙
 
