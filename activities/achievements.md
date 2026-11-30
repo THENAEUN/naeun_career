@@ -14,7 +14,8 @@ source_pages: [1, 2]
 
 | 대회명 | 수상일 | 주관·관련 기관 | 수상 내용 |
 |---|---|---|---|
-| 2025 빅데이터 분석 경진대회 | 2025.11.22 | Big Data Center, Jeonju University | 장려상 |
+| 2026 AI Bootcamp Innovation Challenger | 2026.11.22 | Big Data Center, Jeonju University | 장려상 |
+| 2025 빅데이터 분석 경진대회 | 2025.11.27 | 한국인공지능.소프트웨어산업협회 | 한국인공지능.소프트웨어산업협회장상 (한국마이크로소프트 분과) |
 | 2024 빅데이터 분석 경진대회 | 2024.11.02 | Big Data Center, Jeonju University | 총장상 |
 | AI융합 문제발굴 산학연계 해커톤 | 2024.08.23 | AI Innovation Convergence University Project Group, Chonnam National University | 은상 |
 | 2023년 특성화 분야 MD 국내외 서비스러닝 경진대회 | 2024.01.24 | University Innovation Support Project, Jeonju University | 최우수상 |
