@@ -9,7 +9,7 @@
 | 교육·연수 | activities 안의 해당 .md | 활동·결과·증빙 추가 |
 | 학력·지원 방향 | profile.md | 실제 상태로 수정 |
 | 기술·학습·수행 가능 작업 | skills.md | 실제 사용 사례와 근거를 연결 |
-| 수상·선정 | achievements.md | 상명·날짜·증빙 추가 |
+| 수상·선정 | activities/achievements.md | 상명·날짜·증빙 추가 |
 | 새 경험의 전체 목록 | README.md | 새 상세 문서의 상대 링크 추가 |
 | 자료 범위·장기 작업 맥락 | memory.md | 맥락이 바뀐 경우만 수정 |
 | 읽기·작성 규칙 | AGENTS.md | 규칙이 바뀐 경우만 수정 |
@@ -103,8 +103,10 @@ jobs:
 
 ## 실행이 실패하면
 - Actions에서 실패한 실행과 단계를 열어 오류를 확인합니다.
+- `No module named 'archive_builder'`: `scripts/build_html.py`와 `scripts/archive_builder.py`가 같은 폴더에 있어야 합니다. 다운로드 중 붙은 `(1)` 등의 접미사가 있는 파일을 정식 파일 대신 올리지 않습니다.
 - Duplicate record_id: 새 프로젝트 ID가 기존 기록과 겹치는지 확인합니다.
-- Missing target: Markdown에 적은 파일 경로와 실제 파일 위치를 대조합니다.
+- Missing targets: 출력된 모든 문서와 경로를 확인합니다. Markdown 링크는 문서 위치를 기준으로 하므로 `activities/` 안에서 루트 README는 `../README.md`, PDF는 `../sources/portfolio_bootcamp.pdf`입니다. 미작성 링크를 `(링크)`처럼 실제 경로 자리에 남기지 않습니다.
+- 사진 경로에 공백·괄호가 있으면 `![설명](<../sources/awards/실제 파일명.jpeg>)`처럼 꺾쇠로 감쌉니다. URL로 인코딩한 경로와 한글 자모 조합 차이도 생성기에서 처리합니다. 파일이 없으면 사진 확인 안내를 표시하면서 나머지 HTML 생성은 계속합니다.
 - Missing metadata: 새 경험 문서의 맨 위 메타데이터가 빠졌는지 확인합니다.
 - git push의 쓰기 권한 오류: 워크플로의 contents: write 선언이 유지되는지와 저장소·조직의 Actions 권한 정책을 확인합니다.
 - main이 직접 쓰기 금지된 보호 브랜치이면 이 직접 커밋 방식은 차단될 수 있습니다. 해당 환경에서는 PR 방식으로 바꿔야 합니다.

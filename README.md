@@ -38,7 +38,7 @@ HTML만 전달할 때는 [docs/index.html](docs/index.html)을 사용합니다. 
 - [그래프 기반 스킨케어 추천 시스템](research/skincare-recommendation.md)
 
 ## 활동·실적
-- [수상·선정 이력](achievements.md)
+- [수상·선정 이력](activities/achievements.md)
 - [교육·특강](activities/training.md)
 - [해외연수·교류](activities/global-programs.md)
 
