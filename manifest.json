@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "repository": "THENAEUN/naeun_career",
-  "build_id": "62b91d8926346bec90d07319681d140207229a2c6f53052b343a5f25c2af75d9",
+  "build_id": "f2bca4ca7bb5dd2b475cc3c86830dd9bd403bfacfa1c1bd26aa17973fec8caf4",
   "build_id_kind": "sha256_of_generation_inputs_not_git_commit",
   "path_base": "repository_root",
   "path_separator": "/",
@@ -93,7 +93,7 @@
       "is_fact_record": false,
       "html_anchor": "guide-agents",
       "html_path": "docs/index.html#guide-agents",
-      "sha256": "9125695ec84f2b1217d2fe6c92d432820c347b89269d41ca8e813a2c48eb70a0",
+      "sha256": "32047bb9e961d517f00dfd91c796afa849cfc8dcbaadfb85deafea44fe663af9",
       "missing_sections": [],
       "media": []
     },
@@ -108,7 +108,7 @@
       "is_fact_record": false,
       "html_anchor": "guide-readme",
       "html_path": "docs/index.html#guide-readme",
-      "sha256": "08de35289e5d3fbabee01ce85c082c770c605fbbdef8d2cf7db37220403657b6",
+      "sha256": "ef9433feac4bdf90f35dd048933da7074bf28e296b10023c2d272943eeeaf818",
       "missing_sections": [],
       "media": []
     },
@@ -182,7 +182,7 @@
       "is_fact_record": false,
       "html_anchor": "guide-editing",
       "html_path": "docs/index.html#guide-editing",
-      "sha256": "7ae04c0d7ad1fa5ad4e53eff96ff79dced16efdf45f11ff0a5f66c575c47d426",
+      "sha256": "9bf6f9aa1d22c4b6d793f817264229978b2e32d25d8a59222609cc234a7b578b",
       "missing_sections": [],
       "media": []
     },
@@ -287,41 +287,13 @@
         1,
         2
       ],
-      "canonical_path": "achievements.md",
+      "canonical_path": "activities/achievements.md",
       "title": "수상·선정 이력",
       "is_fact_record": true,
       "html_anchor": "achievements-main",
       "html_path": "docs/index.html#achievements-main",
-      "sha256": "2f8f85ac0a542beb97a4266fc3de5a703a64ba0d3c6df3ad8111102ea6a31d2b",
+      "sha256": "a8fa262092ff6e610a96c86650a364da68723b36b913ae4fe4c05f08124c27ce",
       "missing_sections": [
-        {
-          "section_title": "경진대회 수상",
-          "text": "| 2025 빅데이터 분석 경진대회 | 2025.11.22 | Big Data Center, Jeonju University | 수상 · 상명·등급 확인 필요 |"
-        },
-        {
-          "section_title": "경진대회 수상",
-          "text": "| 2024 빅데이터 분석 경진대회 | 2024.11.02 | Big Data Center, Jeonju University | 수상 · 상명·등급 확인 필요 |"
-        },
-        {
-          "section_title": "경진대회 수상",
-          "text": "| AI융합 문제발굴 산학연계 해커톤 | 2024.08.23 | AI Innovation Convergence University Project Group, Chonnam National University | 수상 · 상명·등급 확인 필요 |"
-        },
-        {
-          "section_title": "경진대회 수상",
-          "text": "| 2023년 특성화 분야 MD 국내외 서비스러닝 경진대회 | 2024.01.24 | University Innovation Support Project, Jeonju University | 수상 · 상명·등급 확인 필요 |"
-        },
-        {
-          "section_title": "경진대회 수상",
-          "text": "| AI 해커톤 - AI를 활용한 auto car 자율주행 | 2023.12.26 | AI Innovation Convergence University Project Group | 수상 · 상명·등급 확인 필요 |"
-        },
-        {
-          "section_title": "경진대회 수상",
-          "text": "| 2023 COSS 서포터즈 워크숍 콘텐츠 제작 경진대회 | 2023.06.23 | National Research Foundation of Korea | 수상 · 상명·등급 확인 필요 |"
-        },
-        {
-          "section_title": "교내대회·교내 선정 수상",
-          "text": "세 항목의 상세 수상일, 활동·제안 내용, 본인 역할과 증빙 링크는 확인 필요입니다."
-        },
         {
           "section_title": "출처와 기록 기준",
           "text": "명시되지 않은 수상 등급·팀 규모·개인 기여·분석 방법·성과 수치는 확인 필요로 남겼습니다."
@@ -330,12 +302,23 @@
       "media": [
         {
           "kind": "image",
+          "alt": "2026 AI Bootcamp Innovation Challenger 상장",
+          "canonical_path": "sources/awards/2026 라운드업.jpeg",
+          "mime_type": "image/jpeg",
+          "sha256": "deb9e10f49d8cbcb5e009856134a4f449c3b350310fbe66ef385bb0ed7173b81",
+          "size_bytes": 1849439,
+          "embedded_in_html": true,
+          "availability": "available"
+        },
+        {
+          "kind": "image",
           "alt": "2025 빅데이터 분석 경진대회 상장",
           "canonical_path": "sources/awards/bigdata-2025.jpeg",
           "mime_type": "image/jpeg",
           "sha256": "6f36f42dbc5a59397d45e649b11c54702bd16259e8b1cf43cffc64f7752dd779",
           "size_bytes": 590830,
-          "embedded_in_html": true
+          "embedded_in_html": true,
+          "availability": "available"
         },
         {
           "kind": "image",
@@ -344,7 +327,38 @@
           "mime_type": "image/jpeg",
           "sha256": "a445720013f54ba4465e5229821f29f589216053be7bb36aff697bf919b8cde0",
           "size_bytes": 191496,
-          "embedded_in_html": true
+          "embedded_in_html": true,
+          "availability": "available"
+        },
+        {
+          "kind": "image",
+          "alt": "2024 AI융합 문제발굴 산학연계 해커톤 상장",
+          "canonical_path": "sources/awards/2024_coss.jpeg",
+          "mime_type": "image/jpeg",
+          "sha256": null,
+          "size_bytes": null,
+          "embedded_in_html": false,
+          "availability": "missing"
+        },
+        {
+          "kind": "image",
+          "alt": "2023년 특성화 분야 MD 국내외 서비스러닝 경진대회 상장",
+          "canonical_path": "sources/awards/2023 해외 서비스러닝 경지낻회.jpeg",
+          "mime_type": "image/jpeg",
+          "sha256": "b8a9d1471584aaff4c66ba65791e3d3958acae09e094ac9d1c0a49a9d94afb2c",
+          "size_bytes": 395975,
+          "embedded_in_html": true,
+          "availability": "available"
+        },
+        {
+          "kind": "image",
+          "alt": "AI를 활용한 auto car 자율주행 경진대회 상장",
+          "canonical_path": "sources/awards/AI auto 자율주행 경진대회.jpeg",
+          "mime_type": "image/jpeg",
+          "sha256": "9add600aa7ec4a88921def0b416f354a935389d183ad6f449ddc1837e52db9d5",
+          "size_bytes": 180273,
+          "embedded_in_html": true,
+          "availability": "available"
         }
       ]
     },
@@ -462,7 +476,8 @@
           "mime_type": "image/jpeg",
           "sha256": "c424bda9d77e39492ecb2979be5884881c5ed3685e0765880d7f166f663b2327",
           "size_bytes": 2461453,
-          "embedded_in_html": true
+          "embedded_in_html": true,
+          "availability": "available"
         }
       ]
     },
@@ -1341,155 +1356,114 @@
     {
       "record_id": "project:tourism-trend-agent",
       "record_type": "project",
-      "verification_status": "source_based_draft",
+      "verification_status": "source_and_repository_reviewed_draft",
       "source_ids": [
         "portfolio-001"
       ],
       "source_pages": [
         1
       ],
+      "source_locations": [
+        {
+          "source_id": "portfolio-001",
+          "pages": [
+            1
+          ]
+        },
+        {
+          "repository": "THENAEUN/trend-system-public",
+          "commit": "93faa78f2d6f9dfda3f709a6a059a335b98be348",
+          "repository_url": "https://github.com/THENAEUN/trend-system-public",
+          "reviewed_at": "2026-11-30",
+          "review_scope": "static_code_review_and_offline_unit_tests"
+        }
+      ],
+      "user_confirmation": {
+        "date": "2026-11-30",
+        "basis": "user_statement_in_current_conversation",
+        "confirmed_fields": [
+          "duration_months",
+          "team_size",
+          "role_split",
+          "development_difficulties",
+          "qualitative_improvement",
+          "chatgpt_use_for_analysis_method_design"
+        ]
+      },
       "canonical_path": "projects/tourism-trend-agent.md",
       "title": "트렌드 조사 및 아이디어 구체화 활용 도우미 에이전트",
       "is_fact_record": true,
       "html_anchor": "project-tourism-trend-agent",
       "html_path": "docs/index.html#project-tourism-trend-agent",
-      "sha256": "29852f89ac9ae67f8121a3d4b1c4861524b8df719845ed2a18b5d6197af5929d",
+      "sha256": "40ddb3ca1f7afcfc95ef431504bda8be5f505fc48161b57d4e7907859b75e732",
       "missing_sections": [
         {
           "section_title": "기본 정보",
-          "text": "기간: 2026년(세부 기간 확인 필요)"
+          "text": "기간: 2개월(사용자 확인). 연도는 원본 문서의 2026년 표기를 유지하며, 실제 시작·종료 날짜는 확인 필요."
         },
         {
           "section_title": "기본 정보",
-          "text": "팀 규모: 확인 필요"
+          "text": "진행 상태: 공개 저장소에서 트렌드 수집·검토·집계 파이프라인, API, 웹 화면, 테스트와 예약 실행 설정을 확인함. 실제 서비스 운영·공모전 제출·전체 프로젝트 완료 여부는 확인 필요."
         },
         {
-          "section_title": "기본 정보",
-          "text": "진행 상태: 확인 필요"
-        },
-        {
-          "section_title": "기본 정보",
-          "text": "코드 저장소: 확인 필요"
-        },
-        {
-          "section_title": "기본 정보",
-          "text": "원문에 명시된 기술·방법: 확인 필요"
+          "section_title": "프로젝트 개요와 확인 범위",
+          "text": "이번 공개 코드에서 확인한 범위는 본인 담당 분야인 업종별 트렌드 모니터링 기능이다. 후속 에이전트의 실제 구현·연동·완료 여부와 저장소 위치는 확인 필요하다. 상권 분석, 상품 예산 계산, 한국관광공사 API 연동, 맞춤형 상품 아이디어 생성 기능은 이번 확인 커밋에서 구현 근거를 찾지 못했으며, 전체 서비스에서 미구현이라고 단정하지 않는다."
         },
         {
           "section_title": "개인 기여와 팀 결과 구분",
-          "text": "위 작업 중 직접 수행한 범위: 확인 필요"
+          "text": "팀원 담당으로 분담한 범위(사용자 확인): 사용자가 선택한 트렌드를 주변 상권과 연결하고 상품 아이디어로 발전시키는 후속 에이전트 개발. 실제 완료 범위와 연동 결과는 확인 필요."
         },
         {
           "section_title": "개인 기여와 팀 결과 구분",
-          "text": "팀원이 수행한 범위: 확인 필요"
-        },
-        {
-          "section_title": "개인 기여와 팀 결과 구분",
-          "text": "공동으로 결정한 사항: 확인 필요"
+          "text": "확인된 역할 분담: 본인의 트렌드 분석 시스템과 팀원의 후속 아이디어 발전 에이전트로 구분했다. 분담 외의 공동 의사결정은 확인 필요."
         },
         {
           "section_title": "배경과 목표",
-          "text": "해결하려던 문제와 대상 사용자: 확인 필요"
+          "text": "정확한 대상 사용자와 사전에 정한 성공 기준: 확인 필요."
         },
         {
           "section_title": "배경과 목표",
-          "text": "성공 기준: 확인 필요"
+          "text": "지역 상권의 실제 수요·매출 개선이나 상품 출시로 이어졌는지: 확인 필요."
         },
         {
-          "section_title": "문제 해결 사례",
-          "text": "실제 어려움: 확인 필요"
+          "section_title": "사용자 설명에 따른 개발 과정",
+          "text": "6. 결과: 사용자는 변경 후 트렌드 추출 결과가 많이 개선되었다고 설명했다. 정성적 평가이며, 개선율·정확도·중복 감소율·비교 표본 수는 측정 자료가 없어 확인 필요다."
         },
         {
-          "section_title": "문제 해결 사례",
-          "text": "검토한 방법: 확인 필요"
+          "section_title": "성과와 검증 상태",
+          "text": "정량 성과: 실제 유행 판정 정확도, 처리 시간, 비용 절감률, 사용자 수, 매출·상품 기획 개선 수치는 확인 필요. 테스트 개수를 모델 정확도나 개인 성과 수치로 바꾸지 않는다."
         },
         {
-          "section_title": "문제 해결 사례",
-          "text": "선택한 방법과 이유: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "본인이 실행한 작업: 확인 필요"
-        },
-        {
-          "section_title": "문제 해결 사례",
-          "text": "결과와 확인 방법: 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "정량 성과: 미기재. 측정 여부 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "측정 조건·비교 기준: 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "구현 결과물·발표 자료: 확인 필요"
-        },
-        {
-          "section_title": "성과와 근거",
-          "text": "관련 코드·커밋·PR: 확인 필요"
+          "section_title": "성과와 검증 상태",
+          "text": "발표 자료·공모전 제출 결과·수상 여부: 확인 필요."
         },
         {
           "section_title": "한계와 배운 점",
-          "text": "확인 필요"
-        },
-        {
-          "section_title": "출처와 확인 사항",
-          "text": "본 문서는 원문 기반 초안이며, 개인 기여·현재 상태·성과를 추가 확인해야 함."
+          "text": "본인이 직접 정리한 배운 점, 이후의 추가 개선, 대안별 비교 결과: 확인 필요."
         },
         {
           "section_title": "개발 과정의 AI 활용 기록",
-          "text": "사용 여부: 확인 필요 (사용 / 미사용 / 확인 필요 중 실제 상태로 수정)"
+          "text": "도구와 시점: ChatGPT를 트렌드 분석 방법 검토·개선 과정에 사용. 당시 모델과 정확한 사용 날짜는 확인 필요."
         },
         {
           "section_title": "개발 과정의 AI 활용 기록",
-          "text": "도구·모델과 사용 시점: 확인 필요"
+          "text": "입력 내용: 아래의 두 질문. 공공데이터·API 제약이나 기존 결과를 당시 프롬프트에 함께 제공했는지는 확인 필요."
         },
         {
           "section_title": "개발 과정의 AI 활용 기록",
-          "text": "AI를 사용한 목적과 맡긴 작업: 확인 필요"
+          "text": "AI 제안의 채택·수정 이유: 기존 트렌드 추출의 한계를 개선하기 위한 참고 자료로 활용했다. 개별 제안을 어떤 기준으로 채택·폐기했는지는 확인 필요."
         },
         {
           "section_title": "개발 과정의 AI 활용 기록",
-          "text": "입력한 맥락·자료·요구사항·제약: 확인 필요"
+          "text": "검증과 결과: ChatGPT가 트렌드를 얼마나 잘 추출하는지 결과를 살펴봤고, 방법 수정 후 많이 개선되었다고 정성적으로 평가했다. 확인한 구체 사례·평가 기준·표본·측정 수치는 확인 필요."
         },
         {
           "section_title": "개발 과정의 AI 활용 기록",
-          "text": "실제 프롬프트 또는 재현 가능한 요청 요약: 확인 필요"
+          "text": "코드 생성·디버깅에 사용했는지, 사용했다면 생성 범위와 직접 수정한 범위: 확인 필요. 방법 검토에 사용했다는 설명을 코드 전체를 AI가 생성했다는 주장으로 확대하지 않는다."
         },
         {
-          "section_title": "개발 과정의 AI 활용 기록",
-          "text": "AI가 제안·생성한 내용: 확인 필요"
-        },
-        {
-          "section_title": "개발 과정의 AI 활용 기록",
-          "text": "내가 직접 설계·판단·구현한 내용: 확인 필요"
-        },
-        {
-          "section_title": "개발 과정의 AI 활용 기록",
-          "text": "AI 결과를 채택·수정·폐기한 이유: 확인 필요"
-        },
-        {
-          "section_title": "개발 과정의 AI 활용 기록",
-          "text": "내가 발견한 오류와 직접 수정한 과정: 확인 필요"
-        },
-        {
-          "section_title": "개발 과정의 AI 활용 기록",
-          "text": "검증 방법과 실제 확인 결과: 확인 필요"
-        },
-        {
-          "section_title": "개발 과정의 AI 활용 기록",
-          "text": "반복 개선 과정: 확인 필요"
-        },
-        {
-          "section_title": "개발 과정의 AI 활용 기록",
-          "text": "기여한 효과와 한계: 확인 필요 (시간·정확도 등 수치는 측정한 경우만 기록)"
-        },
-        {
-          "section_title": "개발 과정의 AI 활용 기록",
-          "text": "근거 자료: 확인 필요 (공개 가능한 대화 요약, 커밋·PR, 실행 기록, 테스트 결과 등)"
+          "section_title": "출처와 기록 기준",
+          "text": "개인 담당 분야, 초기 문제와 변경 이유, 방법 검토를 위한 ChatGPT 사용은 사용자 설명으로 확인했다. 세부 코드 작성 이력·AI 생성 범위·정량 개선·실제 운영 성과는 추가 확인이 필요하다."
         }
       ],
       "media": []
@@ -1697,12 +1671,12 @@
     }
   ],
   "generation_inputs": {
-    "AGENTS.md": "9125695ec84f2b1217d2fe6c92d432820c347b89269d41ca8e813a2c48eb70a0",
+    "AGENTS.md": "32047bb9e961d517f00dfd91c796afa849cfc8dcbaadfb85deafea44fe663af9",
     "CHECKLIST.md": "560f026dec79dc8eba6d6a03353fea6dc4200d66ea36a49c95cda49bf0239a5f",
-    "EDITING.md": "7ae04c0d7ad1fa5ad4e53eff96ff79dced16efdf45f11ff0a5f66c575c47d426",
-    "README.md": "08de35289e5d3fbabee01ce85c082c770c605fbbdef8d2cf7db37220403657b6",
+    "EDITING.md": "9bf6f9aa1d22c4b6d793f817264229978b2e32d25d8a59222609cc234a7b578b",
+    "README.md": "ef9433feac4bdf90f35dd048933da7074bf28e296b10023c2d272943eeeaf818",
     "START_HERE.md": "8438396979b9639f80b581673ff394af7e14995f3f8d266dde60133e843a83d4",
-    "achievements.md": "2f8f85ac0a542beb97a4266fc3de5a703a64ba0d3c6df3ad8111102ea6a31d2b",
+    "activities/achievements.md": "a8fa262092ff6e610a96c86650a364da68723b36b913ae4fe4c05f08124c27ce",
     "activities/global-programs.md": "731ccef214cabb7f4d4f1caf4e5a4d284411d034a7f973c69b3908be88f16045",
     "activities/training.md": "7c2b3b229b650eb6d32b86e57b2f3934aa8dec47ae0172c6d37f464902109ea2",
     "experience/research-assistant.md": "beb96199634f792769303c96690031378b59800be120208570da12bf5cd3d129",
@@ -1715,15 +1689,24 @@
     "projects/hospital-delivery-robot.md": "40318b04c04fd8185ecadff74f69677b5a7c006a7886bf70d803f1ce4517f7cf",
     "projects/multimodal-braille.md": "1ff2e0d0a79675d34e5139dc123f1863b39200df696b1209f65bf4927038b140",
     "projects/senior-app-assistant.md": "0ed2127f4e999d642c597f06bf8bad7aaf33e25f7565196fd608744d63a518a2",
-    "projects/tourism-trend-agent.md": "29852f89ac9ae67f8121a3d4b1c4861524b8df719845ed2a18b5d6197af5929d",
+    "projects/tourism-trend-agent.md": "40ddb3ca1f7afcfc95ef431504bda8be5f505fc48161b57d4e7907859b75e732",
     "projects/vit-dehazing.md": "0c79d8a68281fe7b797909631d1e42ab17b5bdb1b56a8c21a69fc9c91ca467f9",
     "research/skincare-recommendation.md": "065a53b0b16329c819981de0e24f8ebba761e660fdda43a7ca89cafebb0097ab",
-    "scripts/archive_builder.py": "b312c1942698dd5048e51dca88f7d4f72f178625f415d569fbd991a648e143bb",
+    "scripts/archive_builder (1).py": "7d4b7b4f862a28d92e3c4dbe41b9edc888ebc2282364cc20ddd1ae076495888b",
+    "scripts/archive_builder.py": "24613159975d189106afcee436fbca353fdda4aa12c67d12c6b9e7439ff21c42",
     "scripts/build_html.py": "4029869b9c3747fde71d27d2bd6e50cfd1621d8a2e8cdbc413b585bb6724de20",
     "skills.md": "25e351eddceae2a69284d8e96a8851641f0d583b373cb47392a821a733ad169a",
     "sources/2023_coss.jpeg": "1588c3c283a208b124d7136593a0cfb17f16b898b9982275fb241660823ff632",
     "sources/ID.jpeg": "c424bda9d77e39492ecb2979be5884881c5ed3685e0765880d7f166f663b2327",
     "sources/README.md": "f3e4f9731ebc5357cda675c9ded40b9d5bf5aa6c68047bad5c699b4ed8c0b910",
+    "sources/awards/2023 해외 서비스러닝 경지낻회.jpeg": "b8a9d1471584aaff4c66ba65791e3d3958acae09e094ac9d1c0a49a9d94afb2c",
+    "sources/awards/2023 해외 서비스러닝 경지낻회.jpeg": "b8a9d1471584aaff4c66ba65791e3d3958acae09e094ac9d1c0a49a9d94afb2c",
+    "sources/awards/2024 산학연계 해커톤.jpeg": "f91a339e0d16292af4f89f6b118b0bf518d20a8214c80cacdfe2712bce908cfd",
+    "sources/awards/2024 산학연계 해커톤.jpeg": "f91a339e0d16292af4f89f6b118b0bf518d20a8214c80cacdfe2712bce908cfd",
+    "sources/awards/2026 라운드업.jpeg": "deb9e10f49d8cbcb5e009856134a4f449c3b350310fbe66ef385bb0ed7173b81",
+    "sources/awards/2026 라운드업.jpeg": "deb9e10f49d8cbcb5e009856134a4f449c3b350310fbe66ef385bb0ed7173b81",
+    "sources/awards/AI auto 자율주행 경진대회.jpeg": "9add600aa7ec4a88921def0b416f354a935389d183ad6f449ddc1837e52db9d5",
+    "sources/awards/AI auto 자율주행 경진대회.jpeg": "9add600aa7ec4a88921def0b416f354a935389d183ad6f449ddc1837e52db9d5",
     "sources/awards/bigdata-2024.jpeg": "a445720013f54ba4465e5229821f29f589216053be7bb36aff697bf919b8cde0",
     "sources/awards/bigdata-2025.jpeg": "6f36f42dbc5a59397d45e649b11c54702bd16259e8b1cf43cffc64f7752dd779",
     "sources/awards/test.txt": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
@@ -1732,11 +1715,20 @@
     "sources/github-go2-001.md": "0267cde0532c9ed1c55eb91fde314a5cff11f50377880fd976aceabe14de8f4e",
     "sources/portfolio_bootcamp.pdf": "f7ce204b507b7406bb04bd014f09e9b8e8d32ac3de58afb2fa077eb7f512965a",
     "sources/registry.json": "932a5e5b90682a7700521dfb893b167384ccb6a29da3a571c7ca0c614f6d87c5",
-    "templates/project.md": "5f6398f85efa7e3bbd40fe18315ba6f31805404741a0dd7ede7f84e1ba2f2a63"
+    "templates/project.md": "5f6398f85efa7e3bbd40fe18315ba6f31805404741a0dd7ede7f84e1ba2f2a63",
+    "tests/test_archive_builder.py": "2b869bbe93fc2d0f9e6afd22b0f2944944da8fb78d0e8c04b8bb5bdf1ed6b7f1"
   },
   "generated_files": [
     "FILE_MAP.md",
     "docs/index.html",
     "manifest.json"
+  ],
+  "missing_images": [
+    {
+      "record_id": "achievements:main",
+      "document_path": "activities/achievements.md",
+      "image_path": "sources/awards/2024_coss.jpeg",
+      "alt": "2024 AI융합 문제발굴 산학연계 해커톤 상장"
+    }
   ]
 }
