@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "repository": "THENAEUN/naeun_career",
-  "build_id": "f2bca4ca7bb5dd2b475cc3c86830dd9bd403bfacfa1c1bd26aa17973fec8caf4",
+  "build_id": "bd46fe9dabad9e52c49008aa1705a48b2879e9af2166ea67350b730df1ba4131",
   "build_id_kind": "sha256_of_generation_inputs_not_git_commit",
   "path_base": "repository_root",
   "path_separator": "/",
@@ -79,6 +79,34 @@
       "evidence_status": "static_review_not_runtime_reproduction",
       "sha256": "b212042c40620f4e64f65c6156eb3ee5f925e7dd05ec666706f589393c8b809c",
       "size_bytes": 1427
+    },
+    {
+      "source_id": "github-storybook-001",
+      "kind": "github_repository_review",
+      "title": "동화 삽화 해설·점자 프로젝트 저장소 확인",
+      "canonical_path": "sources/github-storybook-001.md",
+      "repository": "THENAEUN/storybook-scene-braille",
+      "repository_url": "https://github.com/THENAEUN/storybook-scene-braille",
+      "reviewed_at": "2026-12-20",
+      "evidence_status": "static_review_not_runtime_reproduction",
+      "attachment_sha256": "52395873433af0551a9d21eb9a8aec3665db6f3b1566ff382493b183abce89e8",
+      "commit": "7386658eac0ef5bd8f489564a4ff377e28bac01a",
+      "reviewed_paths": [
+        "AGENTS.md",
+        "README.md",
+        "docs/PROJECT_RECORD.md",
+        "docs/PREPARATION.md",
+        "app.py",
+        "inference.py",
+        "relabel_blip2.py",
+        "train.py",
+        "dataset.py",
+        "preprocess_text.py",
+        "organize_files.py",
+        "resize_overwrite_all.py"
+      ],
+      "sha256": "81c1f6aa3ffb87924ab7acb6b91242e6a444a939fde97fa254ae7e917b50b76f",
+      "size_bytes": 7679
     }
   ],
   "records": [
@@ -108,7 +136,7 @@
       "is_fact_record": false,
       "html_anchor": "guide-readme",
       "html_path": "docs/index.html#guide-readme",
-      "sha256": "ef9433feac4bdf90f35dd048933da7074bf28e296b10023c2d272943eeeaf818",
+      "sha256": "e1ab732d4e2517f74e679b9c6651215a91c3bd2ccb0df37f9e200af9dfe42b35",
       "missing_sections": [],
       "media": []
     },
@@ -273,6 +301,21 @@
       "html_anchor": "evidence-github-dehaze-001",
       "html_path": "docs/index.html#evidence-github-dehaze-001",
       "sha256": "b212042c40620f4e64f65c6156eb3ee5f925e7dd05ec666706f589393c8b809c",
+      "missing_sections": [],
+      "media": []
+    },
+    {
+      "record_id": "evidence:github-storybook-001",
+      "record_type": "evidence_review_not_experience",
+      "canonical_path": "sources/github-storybook-001.md",
+      "title": "동화 삽화 해설·점자 프로젝트 저장소 확인",
+      "verification_status": "not_applicable",
+      "source_ids": [],
+      "source_pages": [],
+      "is_fact_record": false,
+      "html_anchor": "evidence-github-storybook-001",
+      "html_path": "docs/index.html#evidence-github-storybook-001",
+      "sha256": "81c1f6aa3ffb87924ab7acb6b91242e6a444a939fde97fa254ae7e917b50b76f",
       "missing_sections": [],
       "media": []
     },
@@ -1040,9 +1083,10 @@
     {
       "record_id": "project:multimodal-braille",
       "record_type": "project",
-      "verification_status": "source_based_draft",
+      "verification_status": "source_and_repository_reviewed_draft",
       "source_ids": [
-        "portfolio-001"
+        "portfolio-001",
+        "github-storybook-001"
       ],
       "source_pages": [
         1
@@ -1052,7 +1096,7 @@
       "is_fact_record": true,
       "html_anchor": "project-multimodal-braille",
       "html_path": "docs/index.html#project-multimodal-braille",
-      "sha256": "1ff2e0d0a79675d34e5139dc123f1863b39200df696b1209f65bf4927038b140",
+      "sha256": "63c6f06889dbaa4123803ce9c1e145d09d3afd80a6c4e5354a27d604e836003b",
       "missing_sections": [
         {
           "section_title": "기본 정보",
@@ -1060,39 +1104,7 @@
         },
         {
           "section_title": "기본 정보",
-          "text": "팀 규모: 확인 필요"
-        },
-        {
-          "section_title": "기본 정보",
           "text": "진행 상태: 확인 필요"
-        },
-        {
-          "section_title": "기본 정보",
-          "text": "코드 저장소: 확인 필요"
-        },
-        {
-          "section_title": "기본 정보",
-          "text": "원문에 명시된 기술·방법: 멀티모달 AI(구체적 모델·라이브러리 확인 필요)"
-        },
-        {
-          "section_title": "원문에 기재된 작업",
-          "text": "개인 담당 범위 확인 필요. 원문에는 파이프라인 개발로 기재됨."
-        },
-        {
-          "section_title": "개인 기여와 팀 결과 구분",
-          "text": "위 작업 중 직접 수행한 범위: 확인 필요"
-        },
-        {
-          "section_title": "개인 기여와 팀 결과 구분",
-          "text": "팀원이 수행한 범위: 확인 필요"
-        },
-        {
-          "section_title": "개인 기여와 팀 결과 구분",
-          "text": "공동으로 결정한 사항: 확인 필요"
-        },
-        {
-          "section_title": "배경과 목표",
-          "text": "해결하려던 문제와 대상 사용자: 확인 필요"
         },
         {
           "section_title": "배경과 목표",
@@ -1128,19 +1140,15 @@
         },
         {
           "section_title": "성과와 근거",
-          "text": "구현 결과물·발표 자료: 확인 필요"
+          "text": "구현 결과물: Gemini 장면 해설 및 유니코드 점자를 표시하는 Streamlit 앱 코드. 발표 자료·사용자 평가는 확인 필요"
         },
         {
           "section_title": "성과와 근거",
-          "text": "관련 코드·커밋·PR: 확인 필요"
+          "text": "관련 코드: [storybook-scene-braille](https://github.com/THENAEUN/storybook-scene-braille), 확인 커밋: `7386658eac0ef5bd8f489564a4ff377e28bac01a`. PR·실행 결과는 확인 필요"
         },
         {
           "section_title": "한계와 배운 점",
           "text": "확인 필요"
-        },
-        {
-          "section_title": "출처와 확인 사항",
-          "text": "본 문서는 원문 기반 초안이며, 개인 기여·현재 상태·성과를 추가 확인해야 함."
         },
         {
           "section_title": "개발 과정의 AI 활용 기록",
@@ -1193,6 +1201,10 @@
         {
           "section_title": "개발 과정의 AI 활용 기록",
           "text": "근거 자료: 확인 필요 (공개 가능한 대화 요약, 커밋·PR, 실행 기록, 테스트 결과 등)"
+        },
+        {
+          "section_title": "상세 자료 위치와 검증 범위",
+          "text": "개발 과정의 AI 도구 사용 여부·맡긴 작업·본인이 검증 및 수정한 내용: 확인 필요. 기능에 Gemini가 포함된 사실과 구분한다."
         }
       ],
       "media": []
@@ -1674,7 +1686,7 @@
     "AGENTS.md": "32047bb9e961d517f00dfd91c796afa849cfc8dcbaadfb85deafea44fe663af9",
     "CHECKLIST.md": "560f026dec79dc8eba6d6a03353fea6dc4200d66ea36a49c95cda49bf0239a5f",
     "EDITING.md": "9bf6f9aa1d22c4b6d793f817264229978b2e32d25d8a59222609cc234a7b578b",
-    "README.md": "ef9433feac4bdf90f35dd048933da7074bf28e296b10023c2d272943eeeaf818",
+    "README.md": "e1ab732d4e2517f74e679b9c6651215a91c3bd2ccb0df37f9e200af9dfe42b35",
     "START_HERE.md": "8438396979b9639f80b581673ff394af7e14995f3f8d266dde60133e843a83d4",
     "activities/achievements.md": "a8fa262092ff6e610a96c86650a364da68723b36b913ae4fe4c05f08124c27ce",
     "activities/global-programs.md": "731ccef214cabb7f4d4f1caf4e5a4d284411d034a7f973c69b3908be88f16045",
@@ -1687,7 +1699,7 @@
     "projects/chicken-detection-tracking.md": "8390c09a95965df82bb0fd102df89f4f3438bea90e320bdfcdfed90730e5f45e",
     "projects/go2-cave-survivor.md": "b406647154c687f7abf36bc21a816ee1c242bf0eb2d1ee25b23806f5812e1e2a",
     "projects/hospital-delivery-robot.md": "40318b04c04fd8185ecadff74f69677b5a7c006a7886bf70d803f1ce4517f7cf",
-    "projects/multimodal-braille.md": "1ff2e0d0a79675d34e5139dc123f1863b39200df696b1209f65bf4927038b140",
+    "projects/multimodal-braille.md": "63c6f06889dbaa4123803ce9c1e145d09d3afd80a6c4e5354a27d604e836003b",
     "projects/senior-app-assistant.md": "0ed2127f4e999d642c597f06bf8bad7aaf33e25f7565196fd608744d63a518a2",
     "projects/tourism-trend-agent.md": "40ddb3ca1f7afcfc95ef431504bda8be5f505fc48161b57d4e7907859b75e732",
     "projects/vit-dehazing.md": "0c79d8a68281fe7b797909631d1e42ab17b5bdb1b56a8c21a69fc9c91ca467f9",
@@ -1713,8 +1725,9 @@
     "sources/github-chicken-001.md": "6c3998244a17d3da7a0c12bf132de6a9e0875ac981202c164d49aaad78d2de83",
     "sources/github-dehaze-001.md": "b212042c40620f4e64f65c6156eb3ee5f925e7dd05ec666706f589393c8b809c",
     "sources/github-go2-001.md": "0267cde0532c9ed1c55eb91fde314a5cff11f50377880fd976aceabe14de8f4e",
+    "sources/github-storybook-001.md": "81c1f6aa3ffb87924ab7acb6b91242e6a444a939fde97fa254ae7e917b50b76f",
     "sources/portfolio_bootcamp.pdf": "f7ce204b507b7406bb04bd014f09e9b8e8d32ac3de58afb2fa077eb7f512965a",
-    "sources/registry.json": "932a5e5b90682a7700521dfb893b167384ccb6a29da3a571c7ca0c614f6d87c5",
+    "sources/registry.json": "29e54740918524788d1bd34630eb26f5af08817de6cca14bf53ac471f5c44be9",
     "templates/project.md": "5f6398f85efa7e3bbd40fe18315ba6f31805404741a0dd7ede7f84e1ba2f2a63",
     "tests/test_archive_builder.py": "2b869bbe93fc2d0f9e6afd22b0f2944944da8fb78d0e8c04b8bb5bdf1ed6b7f1"
   },

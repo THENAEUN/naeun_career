@@ -25,6 +25,7 @@
 | evidence:github-chicken-001 | evidence_review_not_experience | [sources/github-chicken-001.md](sources/github-chicken-001.md) | [HTML](docs/index.html#evidence-github-chicken-001) |
 | evidence:github-go2-001 | evidence_review_not_experience | [sources/github-go2-001.md](sources/github-go2-001.md) | [HTML](docs/index.html#evidence-github-go2-001) |
 | evidence:github-dehaze-001 | evidence_review_not_experience | [sources/github-dehaze-001.md](sources/github-dehaze-001.md) | [HTML](docs/index.html#evidence-github-dehaze-001) |
+| evidence:github-storybook-001 | evidence_review_not_experience | [sources/github-storybook-001.md](sources/github-storybook-001.md) | [HTML](docs/index.html#evidence-github-storybook-001) |
 | achievements:main | achievements | [activities/achievements.md](activities/achievements.md) | [HTML](docs/index.html#achievements-main) |
 | activity:global-programs | activity | [activities/global-programs.md](activities/global-programs.md) | [HTML](docs/index.html#activity-global-programs) |
 | activity:training | activity | [activities/training.md](activities/training.md) | [HTML](docs/index.html#activity-training) |
@@ -48,6 +49,7 @@
 | github-chicken-001 | [sources/github-chicken-001.md](sources/github-chicken-001.md) | GitHub 고정 커밋 정적 확인 |
 | github-go2-001 | [sources/github-go2-001.md](sources/github-go2-001.md) | GitHub 고정 커밋 정적 확인 |
 | github-dehaze-001 | [sources/github-dehaze-001.md](sources/github-dehaze-001.md) | GitHub 고정 커밋 정적 확인 |
+| github-storybook-001 | [sources/github-storybook-001.md](sources/github-storybook-001.md) | GitHub 고정 커밋 정적 확인 |
 
 ## 생성·작성 결과 구분
 - `docs/index.html`: 안내와 경험 원본 본문을 합친 읽기 스냅샷
@@ -57,6 +59,6 @@
 
 ## 동기화 식별자
 생성 입력 묶음 ID(깃 커밋 번호가 아님):
-f2bca4ca7bb5dd2b475cc3c86830dd9bd403bfacfa1c1bd26aa17973fec8caf4
+bd46fe9dabad9e52c49008aa1705a48b2879e9af2166ea67350b730df1ba4131
 
 원본 변경 후 `python3 scripts/build_html.py`를 실행하고 생성 파일을 함께 반영합니다.
