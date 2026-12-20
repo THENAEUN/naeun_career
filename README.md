@@ -30,7 +30,7 @@ HTML만 전달할 때는 [docs/index.html](docs/index.html)을 사용합니다. 
 | [Go2 Cave Survivor Detection](projects/go2-cave-survivor.md) | 2026년(세부 기간 확인 필요) | 사람 탐지·깊이 계산·좌표 변환·정지 구현 확인, 개인 기여 확인 필요 |
 | [고령자 어플 도우미 서비스 에이전트](projects/senior-app-assistant.md) | 2026년(세부 기간 확인 필요) | 사용자의 편의성을 고려한 화면 구성 |
 | [Vision Transformer 기반 이미지 안개 제거](projects/vit-dehazing.md) | 2026년 1학기 | Vision Transformer 기반 이미지 안개 제거 모델 및 커스텀 손실 함수 설계 |
-| [문맥 인지형 멀티모달 AI 기반 점자 번역 파이프라인](projects/multimodal-braille.md) | 2025.12 ~ 2026.06 | 개인 담당 범위 확인 필요. 원문에는 파이프라인 개발로 기재됨. |
+| [문맥 인지형 멀티모달 AI 기반 점자 번역 파이프라인](projects/multimodal-braille.md) | 2025.12 ~ 2026.06 | 개인 프로젝트: 동화 삽화 해설·유니코드 점자 변환. [코드 저장소](https://github.com/THENAEUN/storybook-scene-braille) |
 | [닭 폐사체 탐지 및 추적 시스템](projects/chicken-detection-tracking.md) | 2025.03 ~ 2025.06 | YOLO 기반 객체 탐지 모델 설계 및 축사 내 폐사체 식별을 위한 개별 객체 추적 알고리즘 개발 |
 
 ## 연구·경력

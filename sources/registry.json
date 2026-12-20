@@ -39,5 +39,31 @@
     "commit": "e77eb3aeba7a2e445759241c82159554147da37c",
     "reviewed_at": "2026-11-20",
     "evidence_status": "static_review_not_runtime_reproduction"
+  },
+  {
+    "source_id": "github-storybook-001",
+    "kind": "github_repository_review",
+    "title": "동화 삽화 해설·점자 프로젝트 저장소 확인",
+    "canonical_path": "sources/github-storybook-001.md",
+    "repository": "THENAEUN/storybook-scene-braille",
+    "repository_url": "https://github.com/THENAEUN/storybook-scene-braille",
+    "reviewed_at": "2026-12-20",
+    "evidence_status": "static_review_not_runtime_reproduction",
+    "attachment_sha256": "52395873433af0551a9d21eb9a8aec3665db6f3b1566ff382493b183abce89e8",
+    "commit": "7386658eac0ef5bd8f489564a4ff377e28bac01a",
+    "reviewed_paths": [
+      "AGENTS.md",
+      "README.md",
+      "docs/PROJECT_RECORD.md",
+      "docs/PREPARATION.md",
+      "app.py",
+      "inference.py",
+      "relabel_blip2.py",
+      "train.py",
+      "dataset.py",
+      "preprocess_text.py",
+      "organize_files.py",
+      "resize_overwrite_all.py"
+    ]
   }
 ]
